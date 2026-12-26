@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>きほくナイト｜紀北町の、若者のゆるい集いの場</title>
+  <meta name="description" content="肩書きをちょっと横に置いて、若者が数ヶ月に一度集まる、紀北町のゆるい集いの場です。次回の日程は、決まりしだいお知らせします。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #1e293b;
+      --navy-dark: #0f172a;
+      --gold: #fbbf24;
+      --gold-deep: #f59e0b;
+      --ink: #4a4a4a;
+      --ink-dark: #2d2d2d;
+      --cream: #fffbeb;
+      --cream-light: #fef3c7;
+    }
+
+    body {
+      font-family: 'Noto Serif JP', serif;
+      background-color: var(--cream);
+      color: var(--ink-dark);
+    }
+
+    /* ── Animations ── */
+    @keyframes shimmer {
+      0%, 100% { opacity: 0.4; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.15); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .float-anim { animation: float 4s ease-in-out infinite; }
+    .star { position: absolute; border-radius: 50%; background: #fef3c7; }
+    .s1 { animation: shimmer 2.5s ease-in-out infinite; }
+    .s2 { animation: shimmer 3.2s ease-in-out infinite 0.8s; }
+    .s3 { animation: shimmer 2.8s ease-in-out infinite 1.5s; }
+
+    /* ── Shared ── */
+    .section-label {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      margin-bottom: 10px;
+    }
+    .section-label span { font-family: 'Noto Sans JP', sans-serif; font-size: 12px; letter-spacing: 4px; text-transform: uppercase; }
+    .divider {
+      width: 60px; height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--gold-deep));
+      border-radius: 4px; margin: 0 auto 24px;
+    }
+    .hand-underline {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='8'%3E%3Cpath d='M0 5 Q20 2 40 5 Q60 8 80 4 Q100 1 120 5 Q140 9 160 4 Q180 1 200 5' stroke='%23fbbf24' stroke-width='2.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: repeat-x;
+      background-position: bottom;
+      background-size: 200px 8px;
+      padding-bottom: 8px;
+    }
+    .wave { line-height: 0; display: block; }
+    .wave svg { display: block; width: 100%; }
+
+    /* ── CTA Button ── */
+    .cta-btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 16px 32px; border-radius: 9999px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+      color: var(--navy-dark); font-weight: 700; font-size: 1rem;
+      text-decoration: none; border: none; cursor: pointer;
+      box-shadow: 0 4px 18px rgba(251,191,36,0.45);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .cta-btn:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 8px 28px rgba(251,191,36,0.6); }
+    .cta-btn svg { flex-shrink: 0; }
+
+    /* ════════════════════════════════════════
+       HERO
+    ════════════════════════════════════════ */
+    .hero {
+      position: relative; overflow: hidden;
+      background: linear-gradient(160deg, var(--navy-dark) 0%, var(--navy) 60%, #1e3a5f 100%);
+    }
+    .hero-stars { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+    .hero-inner {
+      position: relative; z-index: 1;
+      display: flex; flex-direction: column; align-items: center;
+      justify-content: center; text-align: center;
+      padding: 80px 24px 60px;
+    }
+    .hero-logo { margin-bottom: 24px; }
+    .hero-logo img {
+      display: block; border-radius: 20px; width: 220px;
+      box-shadow: 0 0 50px rgba(251,191,36,0.35), 0 8px 32px rgba(0,0,0,0.5);
+    }
+    .hero-catch {
+      font-family: 'Noto Serif JP', serif;
+      font-size: clamp(1rem, 3.5vw, 1.35rem);
+      color: #fef3c7; margin-bottom: 20px; line-height: 1.8;
+    }
+    .hero-catch .hl { color: #fcd34d; font-weight: 600; }
+    .hero-lead {
+      color: #cbd5e1; font-size: clamp(0.85rem, 2.5vw, 1rem);
+      max-width: 480px; margin-bottom: 40px; line-height: 1.9;
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+    .hero-date { margin-top: 12px; color: #94a3b8; font-size: 14px; font-family: 'Noto Sans JP', sans-serif; }
+    .hero-vol {
+      font-family: 'Noto Sans JP', sans-serif; font-weight: 700;
+      color: var(--gold); font-size: 13px; letter-spacing: 4px; margin-bottom: 14px;
+    }
+    .hero-title {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.35rem, 5.4vw, 2rem); color: #fef3c7;
+      line-height: 1.9; margin-bottom: 20px;
+    }
+    .hero-title .hl { color: #fcd34d; }
+    .hero-info {
+      width: 100%; max-width: 420px; margin: 0 auto 32px;
+      padding: 18px 20px; border-radius: 16px;
+      background: rgba(15,23,42,0.45); border: 1px solid rgba(251,191,36,0.35);
+      font-family: 'Noto Sans JP', sans-serif; color: #e2e8f0;
+      font-size: 14px; line-height: 1.8;
+    }
+    .hero-info-date { font-size: 16px; font-weight: 700; color: #fef3c7; }
+    .hero-info-badges { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .hero-info-badges .badge { letter-spacing: 1px; }
+    .badge-strong { background: var(--gold); color: var(--navy-dark); }
+    .badge-soft { background: rgba(251,191,36,0.15); color: #fde68a; border: 1px solid rgba(251,191,36,0.5); }
+
+    /* ════════════════════════════════════════
+       ABOUT
+    ════════════════════════════════════════ */
+    .about { background: var(--cream); padding: 80px 24px; }
+    .about-inner { max-width: 640px; margin: 0 auto; text-align: center; }
+    .about h2 {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.5rem, 4vw, 2rem); color: var(--navy); margin-bottom: 28px;
+    }
+    .about-catchcopy {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1rem, 2.8vw, 1.2rem); color: var(--gold-deep);
+      margin-bottom: 28px; line-height: 1.7;
+    }
+    .about-body {
+      font-family: 'Noto Sans JP', sans-serif;
+      font-size: clamp(0.88rem, 2.2vw, 0.97rem);
+      color: var(--ink); line-height: 2; text-align: left;
+    }
+    .about-body + .about-body { margin-top: 18px; }
+
+    /* ════════════════════════════════════════
+       THEMES (この夜に話したいこと)
+    ════════════════════════════════════════ */
+    .themes { background: var(--cream-light); padding: 80px 24px; }
+    .themes-inner { max-width: 720px; margin: 0 auto; }
+    .themes-title {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.4rem, 4vw, 1.9rem); color: var(--navy);
+      text-align: center; margin-bottom: 32px;
+    }
+    .themes-lead {
+      text-align: center; font-family: 'Noto Sans JP', sans-serif;
+      color: var(--ink); font-size: clamp(0.88rem, 2.2vw, 0.97rem);
+      line-height: 2; margin-bottom: 32px;
+    }
+    .themes-list { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+    .theme-item {
+      background: var(--cream); border-left: 4px solid var(--gold);
+      border-radius: 10px; padding: 14px 20px;
+      font-family: 'Noto Serif JP', serif; font-weight: 500;
+      color: var(--navy); font-size: clamp(0.95rem, 2.4vw, 1.05rem);
+      line-height: 1.7;
+      box-shadow: 0 2px 10px rgba(30,41,59,0.05);
+    }
+    .themes-note {
+      text-align: center; font-family: 'Noto Sans JP', sans-serif;
+      color: var(--ink); font-size: 14px; line-height: 1.9;
+    }
+    .nobr { display: inline-block; }
+
+    /* ════════════════════════════════════════
+       FLOW (当日の流れ)
+    ════════════════════════════════════════ */
+    .flow { background: var(--cream-light); padding: 80px 24px; }
+    .flow-inner { max-width: 720px; margin: 0 auto; }
+    .flow-title {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.4rem, 4vw, 1.9rem); color: var(--navy);
+      text-align: center; margin-bottom: 24px;
+    }
+    .flow-summary {
+      display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
+      gap: 6px 8px; margin-bottom: 36px;
+      font-family: 'Noto Sans JP', sans-serif; font-size: 13px; font-weight: 700; color: var(--navy);
+    }
+    .flow-summary .chip {
+      padding: 4px 12px; border-radius: 9999px;
+      background: var(--cream); border: 1.5px solid #fde68a;
+    }
+    .flow-summary .arrow { color: var(--gold-deep); }
+    .flow-list { list-style: none; position: relative; }
+    .flow-list::before {
+      content: ""; position: absolute; left: 21px; top: 22px; bottom: 22px;
+      width: 2px; background: repeating-linear-gradient(to bottom, var(--gold) 0 6px, transparent 6px 12px);
+    }
+    .flow-step { position: relative; display: flex; gap: 18px; }
+    .flow-step + .flow-step { margin-top: 18px; }
+    .flow-num {
+      position: relative; z-index: 1; flex-shrink: 0;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+      color: var(--gold); display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      font-family: 'Noto Sans JP', sans-serif; font-weight: 700; line-height: 1;
+      box-shadow: 0 0 0 4px var(--cream-light);
+    }
+    .flow-num small { font-size: 8px; letter-spacing: 1px; margin-bottom: 2px; }
+    .flow-num b { font-size: 16px; }
+    .flow-card {
+      flex: 1; min-width: 0; background: var(--cream); border: 1.5px solid #fde68a;
+      border-radius: 14px; padding: 18px 22px;
+      box-shadow: 0 2px 12px rgba(30,41,59,0.06);
+    }
+    .flow-card h3 {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1rem, 2.6vw, 1.1rem); color: var(--navy); margin-bottom: 8px;
+    }
+    .flow-card p {
+      font-family: 'Noto Sans JP', sans-serif; font-size: 14px;
+      color: var(--ink); line-height: 1.85;
+    }
+    .flow-card p + p { margin-top: 6px; }
+
+    /* ════════════════════════════════════════
+       BRING (ごはんのお供を持ち寄る)
+    ════════════════════════════════════════ */
+    .bring { background: var(--cream); padding: 80px 24px; }
+    .bring-inner { max-width: 640px; margin: 0 auto; }
+    .bring-card {
+      background: #fff; border: 2px dashed var(--gold);
+      border-radius: 24px; padding: 36px 32px;
+      box-shadow: 0 4px 20px rgba(30,41,59,0.06);
+    }
+    .bring-title {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.25rem, 3.8vw, 1.6rem); color: var(--navy);
+      text-align: center; line-height: 1.6; margin-bottom: 24px;
+    }
+    .bring-body {
+      font-family: 'Noto Sans JP', sans-serif; font-size: clamp(0.88rem, 2.2vw, 0.97rem);
+      color: var(--ink); line-height: 2;
+    }
+    .bring-body + .bring-body { margin-top: 14px; }
+    .bring-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+    .bring-chips span {
+      padding: 4px 14px; border-radius: 9999px; background: var(--cream-light);
+      border: 1px solid #fde68a; color: #92400e;
+      font-family: 'Noto Sans JP', sans-serif; font-size: 13px; font-weight: 500;
+    }
+    .bring-close {
+      margin-top: 20px; text-align: center;
+      font-family: 'Noto Serif JP', serif; font-weight: 600;
+      color: var(--navy); font-size: clamp(0.95rem, 2.4vw, 1.05rem); line-height: 1.9;
+    }
+
+    /* ════════════════════════════════════════
+       RULES (3つの鉄則) — keep for series identity
+    ════════════════════════════════════════ */
+    .rules { background: var(--cream-light); padding: 80px 24px; }
+    .rules-inner { max-width: 900px; margin: 0 auto; }
+    .rules-title {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.4rem, 4vw, 1.9rem); color: var(--navy);
+      text-align: center; margin-bottom: 48px;
+    }
+    .rules-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px;
+    }
+    .rule-card {
+      background: var(--cream); border: 1.5px solid #fde68a;
+      border-radius: 20px; padding: 28px; position: relative; overflow: hidden;
+      box-shadow: 0 4px 20px rgba(30,41,59,0.08);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .rule-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(30,41,59,0.15); }
+    .rule-num {
+      position: absolute; top: 12px; right: 16px;
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: 4.5rem; color: #fde68a; line-height: 1; user-select: none;
+    }
+    .rule-icon { margin-bottom: 16px; color: var(--navy); }
+    .rule-icon svg { width: 28px; height: 28px; }
+    .rule-card h3 {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: 1.05rem; color: var(--navy); margin-bottom: 12px;
+    }
+    .rule-card p { font-size: 14px; color: var(--ink); line-height: 1.8; font-family: 'Noto Sans JP', sans-serif; }
+
+    /* ════════════════════════════════════════
+       EVENT CARD
+    ════════════════════════════════════════ */
+    .event { background: var(--cream); padding: 80px 24px; }
+    .event-inner { max-width: 720px; margin: 0 auto; }
+    .event-title {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.4rem, 4vw, 1.9rem); color: var(--navy);
+      text-align: center; margin-bottom: 48px;
+    }
+    .event-card {
+      border: 2px solid var(--gold); border-radius: 24px; overflow: hidden;
+      box-shadow: 0 8px 40px rgba(30,41,59,0.12);
+    }
+    .event-card-header {
+      background: linear-gradient(135deg, var(--navy), var(--navy-dark));
+      padding: 20px 32px; display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    .badge {
+      display: inline-block; padding: 4px 12px; border-radius: 9999px;
+      font-size: 12px; font-weight: 700; font-family: 'Noto Sans JP', sans-serif;
+      letter-spacing: 2px;
+    }
+    .badge-new { background: var(--gold); color: var(--navy-dark); }
+    .badge-open { background: rgba(251,191,36,0.2); color: var(--gold); border: 1px solid var(--gold); }
+    .event-vol { color: #fbbf24; font-family: 'Noto Sans JP', sans-serif; font-size: 14px; letter-spacing: 4px; }
+    .event-card-body { background: #fff; padding: 32px; }
+    .event-card-body h3 {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.1rem, 3.5vw, 1.5rem); color: var(--navy);
+      line-height: 1.4; margin-bottom: 12px;
+    }
+    .event-card-body h3 .accent { color: var(--gold-deep); }
+    .event-card-body .desc {
+      font-size: 14px; color: var(--ink); line-height: 1.8; margin-bottom: 24px;
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+    .event-card-body .desc-lead {
+      font-family: 'Noto Serif JP', serif; font-weight: 600;
+      color: var(--navy); font-size: 15px; line-height: 1.8; margin-bottom: 16px;
+    }
+    .event-card-body .desc-group { margin-bottom: 28px; }
+    .event-card-body .desc-group .desc { margin-bottom: 14px; }
+    .event-card-body .desc-group .desc:last-child { margin-bottom: 0; }
+    .growers {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
+      margin-bottom: 28px;
+    }
+    .grower {
+      background: var(--cream); border: 1.5px solid #fde68a; border-radius: 14px;
+      padding: 14px 18px; font-family: 'Noto Sans JP', sans-serif;
+    }
+    .grower-river { display: block; font-size: 12px; color: var(--gold-deep); font-weight: 700; letter-spacing: 1px; margin-bottom: 4px; }
+    .grower-name { display: block; font-family: 'Noto Serif JP', serif; font-weight: 700; color: var(--navy); font-size: 1.05rem; }
+    .event-details {
+      display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px;
+      padding-top: 24px; border-top: 1px dashed #fde68a;
+    }
+    .event-detail {
+      display: flex; align-items: flex-start; gap: 12px;
+      font-size: 14px; line-height: 1.7; color: var(--ink-dark); font-family: 'Noto Sans JP', sans-serif;
+    }
+    .event-detail svg { color: var(--gold-deep); flex-shrink: 0; margin-top: 2px; }
+    .event-detail .label { font-weight: 700; color: var(--navy); }
+    .event-detail .badge { letter-spacing: 1px; margin-left: 4px; vertical-align: 1px; }
+    .event-note {
+      font-family: 'Noto Sans JP', sans-serif; font-size: 12px;
+      color: #6b7280; line-height: 1.8;
+    }
+    .event-cta { margin-top: 24px; text-align: center; }
+    .event-cta .cta-note {
+      margin-top: 12px; font-size: 12px; color: #9ca3af;
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+
+    /* ════════════════════════════════════════
+       PAST EVENTS (過去回)
+    ════════════════════════════════════════ */
+    .past { background: var(--cream); padding: 80px 24px; }
+    .past-inner { max-width: 720px; margin: 0 auto; }
+    .past-title {
+      font-family: 'Noto Serif JP', serif; font-weight: 700;
+      font-size: clamp(1.4rem, 4vw, 1.9rem); color: var(--navy);
+      text-align: center; margin-bottom: 40px;
+    }
+    .past-list { display: flex; flex-direction: column; gap: 14px; }
+    .past-item {
+      display: flex; align-items: center; gap: 20px;
+      background: var(--cream-light); border: 1.5px solid #fde68a;
+      border-radius: 14px; padding: 20px 24px;
+      box-shadow: 0 2px 12px rgba(30,41,59,0.06);
+      transition: transform 0.2s;
+    }
+    .past-item:hover { transform: translateY(-2px); }
+    .past-meta {
+      display: flex; flex-direction: column; gap: 4px; min-width: 92px;
+    }
+    .past-vol {
+      font-family: 'Noto Sans JP', sans-serif; font-weight: 700;
+      color: var(--gold-deep); font-size: 13px; letter-spacing: 3px;
+    }
+    .past-date {
+      font-family: 'Noto Sans JP', sans-serif; font-weight: 500;
+      color: var(--ink); font-size: 12px; letter-spacing: 0.5px;
+    }
+    .past-item-title {
+      font-family: 'Noto Serif JP', serif; font-weight: 600;
+      color: var(--navy); font-size: clamp(0.95rem, 2.4vw, 1.05rem);
+      line-height: 1.6;
+    }
+
+    /* ════════════════════════════════════════
+       FOOTER
+    ════════════════════════════════════════ */
+    .footer {
+      position: relative;
+      background: linear-gradient(160deg, var(--navy-dark) 0%, var(--navy) 100%);
+      padding: 64px 24px;
+    }
+    .footer-stars { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+    .footer-inner {
+      position: relative; z-index: 1; max-width: 640px;
+      margin: 0 auto; text-align: center;
+    }
+    .footer-logo { display: inline-block; margin-bottom: 24px; }
+    .footer-logo img {
+      display: block; width: 130px; border-radius: 16px;
+      box-shadow: 0 0 30px rgba(251,191,36,0.25), 0 4px 20px rgba(0,0,0,0.4);
+    }
+    .footer-tagline { color: #94a3b8; font-size: 14px; margin-bottom: 32px; font-family: 'Noto Sans JP', sans-serif; }
+    .footer-divider {
+      height: 1px; background: linear-gradient(90deg, transparent, rgba(251,191,36,0.3), transparent);
+      margin: 40px 0 24px;
+    }
+    .footer-copy { color: #6b7280; font-size: 12px; font-family: 'Noto Sans JP', sans-serif; }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      .hero-inner { padding: 60px 20px 40px; }
+      .about, .rules, .event, .themes, .past, .flow, .bring { padding: 60px 20px; }
+      .past-item { flex-direction: column; align-items: flex-start; gap: 6px; }
+      .event-card-header { padding: 16px 20px; }
+      .event-card-body { padding: 26px 20px; }
+      .bring-card { padding: 28px 20px; }
+      .flow-card { padding: 16px 18px; }
+      .flow-step { gap: 14px; }
+      .flow-summary { font-size: 12px; gap: 6px 4px; }
+      .flow-summary .chip { padding: 3px 9px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ════ HERO ════ -->
+  <section class="hero">
+    <div class="hero-stars" id="heroStars"></div>
+    <div class="hero-inner">
+      <div class="hero-logo float-anim">
+        <img src="logo.jpg" alt="きほくナイト" />
+      </div>
+      <p class="hero-vol" id="nextVol">きほくナイト</p>
+      <h1 class="hero-title" id="nextTitle">
+        <span class="hl hand-underline">名前で呼び合える関係から、</span><br>
+        <span class="hl hand-underline">紀北町の夜が始まる。</span>
+      </h1>
+      <p class="hero-lead">
+        肩書きをちょっと横に置いて、<br>
+        若者が数ヶ月に一度集まる、ゆるい集いの場です。
+      </p>
+      <div class="hero-info">
+        <div class="hero-info-date" id="nextDate">次回は、日程を調整中です</div>
+        <div id="nextNote">決まりしだい、このページでお知らせします。</div>
+      </div>
+      <a class="cta-btn" data-next-link href="#past"><span>これまでの回を見る</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+    </div>
+    <div class="wave">
+      <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" height="60"><path d="M0,30 C180,60 360,0 540,30 C720,60 900,0 1080,30 C1260,60 1380,10 1440,30 L1440,60 L0,60 Z" fill="#fffbeb"/></svg>
+    </div>
+  </section>
+
+  <!-- ════ ABOUT ════ -->
+  <section class="about">
+    <div class="about-inner">
+      <div class="section-label">
+        <span style="color:#fbbf24;">★</span>
+        <span style="color:#f59e0b;">About</span>
+        <span style="color:#fbbf24;">★</span>
+      </div>
+      <div class="divider"></div>
+      <h2>きほくナイトとは？</h2>
+
+      <p class="about-catchcopy">「自分と地域をちょっと良くする、若者のゆるい集いの場」</p>
+
+      <p class="about-body">行政の枠も、仕事の肩書きも、ちょっと横に置いて、若者が数ヶ月に一度集まる「ゆるい集いの場」です。成功体験も地域の「どうする？」も持ち寄って、対話の中で混ぜ合わせる。きほくナイトを通じて、地域や人とつながったり、仕事やアイディアのヒントになるきっかけになればと思い始めました。</p>
+    </div>
+  </section>
+
+  <!-- wave -->
+  <!-- wave -->
+  <div class="wave" style="background:#fffbeb;">
+    <svg viewBox="0 0 1440 50" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" height="50"><path d="M0,25 C200,50 400,0 600,25 C800,50 1000,0 1200,25 C1300,37 1380,15 1440,25 L1440,50 L0,50 Z" fill="#fef3c7"/></svg>
+  </div>
+
+  <!-- ════ RULES ════ -->
+  <section class="rules">
+    <div class="rules-inner">
+      <div class="section-label">
+        <span style="color:#fbbf24;">★</span>
+        <span style="color:#f59e0b;">Rules</span>
+        <span style="color:#fbbf24;">★</span>
+      </div>
+      <div class="divider"></div>
+      <h2 class="rules-title">きほくナイトの「3つの鉄則」</h2>
+      <div class="rules-grid">
+        <div class="rule-card">
+          <span class="rule-num">01</span>
+          <div class="rule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>肩書きにとらわれない</h3>
+          <p>専門性はリスペクトしつつ、立場の壁を越えてフラットに語る。</p>
+        </div>
+        <div class="rule-card">
+          <span class="rule-num">02</span>
+          <div class="rule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+          </div>
+          <h3>成功も悩みも、等身大で</h3>
+          <p>カッコいい「できた！」も、泥臭い「困った」も、みんなの学びに変える。</p>
+        </div>
+        <div class="rule-card">
+          <span class="rule-num">03</span>
+          <div class="rule-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          </div>
+          <h3>越境を面白がる</h3>
+          <p>自分の町、自分の業種の外側にこそ、ブレイクスルーの鍵がある。境界を越える刺激を楽しむ。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- wave -->
+  <div class="wave" style="background:#fef3c7;">
+    <svg viewBox="0 0 1440 50" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" height="50"><path d="M0,0 C360,50 720,0 1080,50 C1260,75 1380,20 1440,0 L1440,50 L0,50 Z" fill="#fffbeb"/></svg>
+  </div>
+
+  <!-- ════ PAST EVENTS ════ -->
+  <section class="past" id="past">
+    <div class="past-inner">
+      <div class="section-label">
+        <span style="color:#f59e0b;">★</span>
+        <span style="color:#d97706;">Archive</span>
+        <span style="color:#f59e0b;">★</span>
+      </div>
+      <div class="divider"></div>
+      <h2 class="past-title">これまでのきほくナイト</h2>
+      <div class="past-list">
+        <div class="past-item">
+          <div class="past-meta">
+            <span class="past-vol">Vol.5</span>
+            <span class="past-date">2026.10.23（金）</span>
+          </div>
+          <span class="past-item-title">赤羽川と銚子川、ごはんでめぐる紀北町。</span>
+        </div>
+        <div class="past-item">
+          <div class="past-meta">
+            <span class="past-vol">Vol.4</span>
+            <span class="past-date">2026.8.21（金）</span>
+          </div>
+          <span class="past-item-title">どうしたら、"知り合い"になれる？</span>
+        </div>
+        <div class="past-item">
+          <div class="past-meta">
+            <span class="past-vol">Vol.3</span>
+            <span class="past-date">2026.6.30（火）</span>
+          </div>
+          <span class="past-item-title">ぼくたちのAI事情</span>
+        </div>
+        <div class="past-item">
+          <div class="past-meta">
+            <span class="past-vol">Vol.2</span>
+            <span class="past-date">2026.4.24（金）</span>
+          </div>
+          <span class="past-item-title">ただ飲む、ただ話す。</span>
+        </div>
+        <div class="past-item">
+          <div class="past-meta">
+            <span class="past-vol">Vol.1</span>
+            <span class="past-date">2026.2.27（金）</span>
+          </div>
+          <span class="past-item-title">「伝える」の解像度を上げる</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- wave to footer -->
+  <div class="wave" style="background:#fffbeb;">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none" height="60"><path d="M0,30 C180,60 360,0 540,30 C720,60 900,0 1080,30 C1260,60 1380,10 1440,30 L1440,60 L0,60 Z" fill="#0f172a"/></svg>
+  </div>
+
+  <!-- ════ FOOTER ════ -->
+  <footer class="footer">
+    <div class="footer-stars" id="footerStars"></div>
+    <div class="footer-inner">
+      <div class="footer-logo float-anim">
+        <img src="logo.jpg" alt="きほくナイト" />
+      </div>
+      <p class="footer-tagline">名前で呼び合える関係から、紀北町や周辺地域の夜が始まる。</p>
+      <a class="cta-btn" data-next-link href="#past"><span>これまでの回を見る</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </a>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">© きほくナイト実行委員会</p>
+    </div>
+  </footer>
+
+  <script>
+    // ════════════════════════════════════════
+    //  次回の開催情報 — 決まったら、ここだけ書き換えてください
+    //  date と formUrl の両方が入ると、ページが「参加申し込み受付中」に切り替わります。
+    //  終わったら date と formUrl を '' に戻し、「これまでのきほくナイト」に1件足します。
+    // ════════════════════════════════════════
+    const NEXT = {
+      vol:     'Vol.6',
+      title:   ['', ''],   // 例：['赤羽川と銚子川、', 'ごはんでめぐる紀北町。']
+      date:    '',         // 例：'2月20日（金）19:00〜21:00'
+      note:    '',         // 例：'まちライブラリー＠きほく ／ 参加費 1,000円 ／ 予約制・最大12名'
+      formUrl: '',         // 申込フォームのURL
+    };
+    if (NEXT.date && NEXT.formUrl) {
+      document.getElementById('nextVol').textContent = 'きほくナイト ' + NEXT.vol;
+      if (NEXT.title[0]) document.querySelectorAll('#nextTitle .hl').forEach((el, i) => { el.textContent = NEXT.title[i] || ''; });
+      document.getElementById('nextDate').textContent = NEXT.date;
+      document.getElementById('nextNote').textContent = NEXT.note;
+      document.querySelectorAll('[data-next-link]').forEach(el => {
+        el.href = NEXT.formUrl; el.target = '_blank'; el.rel = 'noopener noreferrer';
+        el.querySelector('span').textContent = NEXT.vol + ' に参加申し込む';
+      });
+    }
+
+    // Generate star dots in hero
+    const heroStars = [
+      [12,8,'s1',2],[25,15,'s2',1.5],[75,5,'s3',2.2],[88,12,'s1',1.4],
+      [95,25,'s2',1.8],[8,35,'s3',2],[18,55,'s1',1.5],[90,45,'s2',2],
+      [82,68,'s3',1.8],[70,10,'s1',2],[45,20,'s2',1.5],[55,8,'s3',2.2],
+      [35,30,'s1',1.4],[60,85,'s2',2],[15,75,'s3',1.5],
+    ];
+    const heroEl = document.getElementById('heroStars');
+    heroStars.forEach(([x,y,cls,size]) => {
+      const d = document.createElement('div');
+      d.className = 'star ' + cls;
+      d.style.cssText = `left:${x}%;top:${y}%;width:${size}px;height:${size}px;opacity:0.5;`;
+      heroEl.appendChild(d);
+    });
+
+    // Generate star dots in footer
+    const footerStars = [[10,20,'s1'],[30,40,'s2'],[70,15,'s1'],[85,35,'s2'],[50,55,'s1'],[20,70,'s2'],[65,75,'s1'],[90,60,'s2']];
+    const footerEl = document.getElementById('footerStars');
+    footerStars.forEach(([x,y,cls]) => {
+      const d = document.createElement('div');
+      d.className = 'star ' + cls;
+      d.style.cssText = `left:${x}%;top:${y}%;width:2px;height:2px;opacity:0.3;`;
+      footerEl.appendChild(d);
+    });
+  </script>
+</body>
+</html>
