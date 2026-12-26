@@ -77,13 +77,22 @@ header{
   display:flex;align-items:center;justify-content:space-between;gap:12px;
 }
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand img{height:34px;width:auto}
+.brand img{height:44px;width:auto}
 .brand .brand-fallback{
   font-family:var(--mincho);font-weight:600;font-size:16px;color:var(--green-deep);
 }
 .header-cta{
   font-size:13px;padding:9px 18px;
 }
+
+.header-nav{display:flex;align-items:center;gap:18px}
+.header-nav .ai{font-size:13.5px;font-weight:700;padding:8px 0;white-space:nowrap}
+.header-in .brand,.header-cta{white-space:nowrap}
+@media(max-width:359px){.header-in{padding:12px 14px;gap:8px}.header-nav{gap:10px}.header-nav .ai{font-size:12.5px}.header-cta{padding:9px 12px}.brand .brand-fallback{font-size:14.5px}}
+@media(max-width:480px){.brand:not(.nologo) .brand-fallback{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.svc .more{display:inline-block;margin-top:8px;padding:4px 0;font-size:14.5px;font-weight:700}
+.formnote{font-size:14.5px;margin-top:26px}
+.formnote a{display:inline-block;padding:4px 0;font-weight:700}
 
 /* ---------- ファーストビュー ---------- */
 .hero{
@@ -271,7 +280,7 @@ footer{
   padding:36px 20px 44px;
   text-align:center;font-size:13px;color:var(--gray);
 }
-footer img{height:30px;margin:0 auto 12px}
+footer img{height:56px;margin:0 auto 12px}
 .totop{display:inline-block;margin-top:16px;font-size:12.5px}
 </style>
 </head>
@@ -308,10 +317,13 @@ const CONFIG = {
 <header>
   <div class="header-in">
     <a class="brand" href="#top">
-      <img src="logo.png" alt="きほくコネクト" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
-      <span class="brand-fallback" style="display:none">きほくコネクト</span>
+      <img src="logo.png" alt="" onerror="this.parentNode.classList.add('nologo');this.remove()">
+      <span class="brand-fallback">きほくコネクト</span>
     </a>
-    <a class="btn btn-fill header-cta" href="#contact">相談する</a>
+    <div class="header-nav">
+      <a class="ai" href="https://kihoku-connect.github.io/ai-support/">AI・業務改善</a>
+      <a class="btn btn-fill header-cta" href="#contact">相談する</a>
+    </div>
   </div>
 </header>
 
@@ -405,6 +417,7 @@ const CONFIG = {
       <div class="svc">
         <h3>AI・業務改善支援</h3>
         <p>注文メモ、在庫表、返信文、Googleフォーム、スプレッドシート、発送リストなど。今ある業務から「面倒な作業を1つ減らす」ところから始めます。</p>
+        <a class="more" href="https://kihoku-connect.github.io/ai-support/">AI支援のページを見る</a>
       </div>
       <div class="svc">
         <h3>宿泊施設の販促支援</h3>
@@ -455,8 +468,8 @@ const CONFIG = {
         <div class="card-body">
           <p class="card-cat">AI支援／業務改善／相談窓口</p>
           <h3>AI・業務改善支援</h3>
-          <p>地域の小さな事業者向けに、注文メモ、在庫表、返信文などの日々の面倒な作業を「1つ減らす」支援をしています。</p>
-          <a class="btn btn-fill" data-link="ai" href="#" target="_blank" rel="noopener">支援の詳細を見る</a>
+          <p>地域の小さな事業者向けに、注文メモ、在庫表、返信文などの日々の面倒な作業を「1つ減らす」支援をしています。手書きメモが表になる見本と、30秒の診断を試せます。初回1時間の相談は無料です。</p>
+          <a class="btn btn-fill" data-link="ai" href="#" target="_blank" rel="noopener">AI支援のページを見る</a>
         </div>
       </div>
 
@@ -536,6 +549,7 @@ const CONFIG = {
     </p>
     <a class="btn btn-fill" id="mail-btn" href="#">メールで相談する</a>
     <p class="mailnote">※ メールソフトが開きます</p>
+    <p class="formnote">注文や返信など、日々の作業を減らす相談は<br><a href="https://kihoku-connect.github.io/ai-support/#contact">無料相談のフォームからも送れます</a></p>
   </div>
 </section>
 
