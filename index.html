@@ -2,617 +2,530 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>氏原翔平｜きほくコネクト</title>
-<meta name="description" content="三重県紀北町で、地域の事業と、場と、仕組みをつくる。レモン農園を営みながら、地域と人と仕事をつなぐお手伝いをしています。">
-<!-- OGP -->
-<meta property="og:title" content="氏原翔平｜きほくコネクト">
-<meta property="og:description" content="三重県紀北町で、地域の事業と、場と、仕組みをつくる。レモン農園を営みながら、地域と人と仕事をつなぐお手伝いをしています。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>氏原翔平｜きほくコネクト（三重県紀北町）</title>
+<meta name="description" content="好きな食べもの、1位レモン。本当に農家になりました。ホテル・旅館で約8年働き、いまは三重県紀北町でレモンを育てながら、宿の集客を手伝っています。">
+<link rel="canonical" href="https://kihoku-connect.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kihoku-connect.github.io/">
+<meta property="og:site_name" content="きほくコネクト">
+<meta property="og:title" content="氏原翔平｜きほくコネクト">
+<meta property="og:description" content="好きな食べもの、1位レモン。本当に農家になりました。元ホテルマンが、宿の集客も手伝っています。">
+<meta property="og:image" content="https://kihoku-connect.github.io/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFD928">
+<link rel="icon" href="icon-kurashi.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  --paper:#FDFCF8;      /* 白 */
-  --cream:#F5F2E8;      /* 生成り */
-  --green:#6E9078;      /* 淡い緑（アクセント） */
-  --green-deep:#44603F; /* 濃い緑（見出し・ボタン） */
-  --ink:#3A3F36;        /* 本文 */
-  --gray:#83887E;       /* 補足テキスト */
-  --line:#E4E2D8;       /* 罫線 */
-  --radius:14px;
-  --mincho:"Shippori Mincho",serif;
-  --gothic:"Zen Kaku Gothic New",sans-serif;
-}
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{
-  font-family:var(--gothic);
-  color:var(--ink);
-  background:var(--paper);
-  line-height:1.9;
-  font-size:15.5px;
-  -webkit-font-smoothing:antialiased;
-}
-img{max-width:100%;display:block}
-a{color:var(--green-deep)}
-
-/* ---------- 共通 ---------- */
-.wrap{max-width:960px;margin:0 auto;padding:0 20px}
-section{padding:64px 0}
-.eyebrow{
-  font-size:12px;letter-spacing:.22em;color:var(--green);
-  font-weight:700;margin-bottom:10px;
-}
-h2{
-  font-family:var(--mincho);font-weight:600;
-  font-size:clamp(21px,4.6vw,26px);
-  color:var(--green-deep);line-height:1.5;margin-bottom:10px;
-}
-.sub{color:var(--gray);font-size:14px;margin-bottom:34px}
-
-.btn{
-  display:inline-block;text-decoration:none;text-align:center;
-  padding:14px 30px;border-radius:999px;
-  font-weight:700;font-size:15px;letter-spacing:.04em;
-  transition:opacity .2s;
-}
-.btn:hover{opacity:.85}
-.btn-fill{background:var(--green-deep);color:#fff}
-.btn-ghost{
-  background:rgba(255,255,255,.75);color:var(--green-deep);
-  border:1px solid var(--green)
-}
-
-/* ---------- ヘッダー ---------- */
-header{
-  background:var(--paper);
-  border-bottom:1px solid var(--line);
-}
-.header-in{
-  max-width:960px;margin:0 auto;padding:12px 20px;
-  display:flex;align-items:center;justify-content:space-between;gap:12px;
-}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
-.brand img{height:44px;width:auto}
-.brand .brand-fallback{
-  font-family:var(--mincho);font-weight:600;font-size:16px;color:var(--green-deep);
-}
-.header-cta{
-  font-size:13px;padding:9px 18px;
-}
-
-.header-nav{display:flex;align-items:center;gap:18px}
-.header-nav .ai{font-size:13.5px;font-weight:700;padding:8px 0;white-space:nowrap}
-.header-in .brand,.header-cta{white-space:nowrap}
-@media(max-width:359px){.header-in{padding:12px 14px;gap:8px}.header-nav{gap:10px}.header-nav .ai{font-size:12.5px}.header-cta{padding:9px 12px}.brand .brand-fallback{font-size:14.5px}}
-@media(max-width:480px){.brand:not(.nologo) .brand-fallback{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
-.svc .more{display:inline-block;margin-top:8px;padding:4px 0;font-size:14.5px;font-weight:700}
-.formnote{font-size:14.5px;margin-top:26px}
-.formnote a{display:inline-block;padding:4px 0;font-weight:700}
-
-/* ---------- ファーストビュー ---------- */
-.hero{
-  background:linear-gradient(180deg,var(--paper) 0%,var(--cream) 100%);
-  border-bottom:1px solid var(--line);
-}
-.hero-in{
-  max-width:960px;margin:0 auto;
-  padding:56px 20px 60px;
-  display:grid;gap:36px;align-items:center;
-}
-.hero-lead{
-  font-size:12px;letter-spacing:.24em;color:var(--green);
-  font-weight:700;margin-bottom:16px;
-}
-h1{
-  font-family:var(--mincho);font-weight:700;
-  font-size:clamp(26px,6.6vw,40px);
-  line-height:1.75;color:var(--green-deep);
-  margin-bottom:22px;
-}
-.mk{
-  background:linear-gradient(transparent 68%,rgba(110,144,120,.32) 68%);
-  padding:0 2px;
-}
-.hero-sub{
-  font-size:clamp(14px,3.6vw,15.5px);
-  margin-bottom:30px;
-}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.hero-photo{
-  border-radius:var(--radius);
-  overflow:hidden;
-  position:relative;
-  aspect-ratio:16/10;
-  background:var(--cream);
-}
-.hero-photo img{width:100%;height:100%;object-fit:cover}
-.hero-photo-caption{
-  font-size:12px;color:var(--gray);margin-top:8px;
-}
-@media(min-width:820px){
-  .hero-in{grid-template-columns:1.05fr .95fr;gap:48px;padding:88px 20px 92px}
-}
-
-/* ---------- プロフィール ---------- */
-.profile-grid{display:grid;gap:28px}
-.profile-photo{
-  width:min(260px,70%);
-  aspect-ratio:4/5;
-  border-radius:var(--radius);
-  overflow:hidden;
-  margin:0 auto;
-  position:relative;
-  background:var(--cream);
-}
-.profile-photo img{width:100%;height:100%;object-fit:cover}
-.profile-name{
-  font-family:var(--mincho);font-size:19px;font-weight:600;
-  color:var(--green-deep);margin-bottom:14px;
-}
-.profile-body p{margin-bottom:14px}
-@media(min-width:720px){
-  .profile-grid{grid-template-columns:260px 1fr;align-items:start}
-  .profile-photo{width:100%;margin:0}
-}
-
-/* ---------- レモンのこと ---------- */
-.lemon{background:#FBF7E6}
-.lemon-grid{display:grid;gap:26px;align-items:start}
-.lemon-photo{
-  width:min(280px,80%);
-  aspect-ratio:4/5;
-  border-radius:var(--radius);
-  overflow:hidden;
-  margin:0 auto;
-  position:relative;
-  background:#fff;
-}
-.lemon-photo img{width:100%;height:100%;object-fit:cover}
-.lemon-caption{
-  font-size:12px;color:var(--gray);text-align:center;margin-top:8px;
-}
-.lemon-body p{margin-bottom:14px;max-width:40em}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 26px}
-.chip{
-  background:#fff;border:1px solid #E9DC9E;border-radius:999px;
-  padding:6px 16px;font-size:13px;color:var(--ink);
-}
-.lemon .btn{margin-top:6px}
-@media(min-width:720px){
-  .lemon-grid{grid-template-columns:1fr 280px}
-  .lemon-photo{width:100%;margin:0}
-}
-
-/* ---------- できること ---------- */
-.services{background:var(--cream)}
-.svc-list{display:grid;gap:16px}
-.svc{
-  background:var(--paper);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:22px 22px 20px;
-}
-.svc h3{
-  font-family:var(--mincho);font-size:16.5px;font-weight:600;
-  color:var(--green-deep);margin-bottom:8px;
-}
-.svc p{font-size:14.5px}
-@media(min-width:720px){
-  .svc-list{grid-template-columns:1fr 1fr}
-  .svc:last-child{grid-column:1/-1}
-}
-
-/* ---------- プロジェクト ---------- */
-.cards{display:grid;gap:22px}
-.card{
-  border:1px solid var(--line);border-radius:var(--radius);
-  overflow:hidden;background:#fff;
-  display:flex;flex-direction:column;
-}
-.card-img{
-  aspect-ratio:16/9;
-  background:var(--cream);
-  position:relative;
-}
-.card-img img{width:100%;height:100%;object-fit:cover}
-.ph{
-  position:absolute;inset:0;
-  display:flex;align-items:center;justify-content:center;
-  color:var(--gray);font-size:13px;letter-spacing:.1em;
-  background:repeating-linear-gradient(45deg,var(--cream),var(--cream) 12px,#EFEBDD 12px,#EFEBDD 24px);
-}
-.card-body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
-.card-cat{font-size:11.5px;color:var(--green);font-weight:700;letter-spacing:.06em}
-.card h3{
-  font-family:var(--mincho);font-size:17.5px;font-weight:600;color:var(--green-deep);
-}
-.card p{font-size:14px;flex:1}
-.card .btn{align-self:flex-start;font-size:13.5px;padding:10px 22px}
-.badge{
-  align-self:flex-start;
-  font-size:12.5px;font-weight:700;color:var(--gray);
-  border:1px solid var(--line);border-radius:999px;
-  padding:8px 20px;background:var(--cream);
-}
-@media(min-width:720px){.cards{grid-template-columns:1fr 1fr}}
-
-/* ---------- 相談できること ---------- */
-.consult{background:var(--cream)}
-.consult ul{list-style:none;display:grid;gap:10px;margin-bottom:30px}
-.consult li{
-  background:var(--paper);border:1px solid var(--line);
-  border-radius:10px;padding:13px 16px 13px 42px;
-  font-size:14.5px;position:relative;
-}
-.consult li::before{
-  content:"";position:absolute;left:16px;top:50%;
-  width:9px;height:9px;border-radius:50%;
-  background:var(--green);transform:translateY(-50%);
-}
-.axis{
-  border-left:3px solid var(--green);
-  padding:6px 0 6px 18px;
-  font-family:var(--mincho);
-  color:var(--green-deep);
-  margin-bottom:26px;
-  font-size:15px;line-height:2.1;
-}
-.consult-after{
-  font-size:14.5px;
-  margin-bottom:34px;
-}
-@media(min-width:720px){.consult ul{grid-template-columns:1fr 1fr}}
-
-/* ---------- お問い合わせ ---------- */
-.contact{text-align:center}
-.contact .lead{margin:0 auto 30px;max-width:32em}
-.mailnote{font-size:12px;color:var(--gray);margin-top:12px}
-
-/* ---------- フッター ---------- */
-footer{
-  border-top:1px solid var(--line);
-  background:var(--cream);
-  padding:36px 20px 44px;
-  text-align:center;font-size:13px;color:var(--gray);
-}
-footer img{height:56px;margin:0 auto 12px}
-.totop{display:inline-block;margin-top:16px;font-size:12.5px}
-</style>
-</head>
-<body>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800&family=Yomogi&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
 
 <!-- ============================================================
-  CONFIG：リンク・メールアドレスはこのブロックだけ書き換えればOK
-  （ページ下部の <script> が自動で反映します）
-============================================================= -->
+  CONFIG：リンクとアドレスは、ここだけ書き換えればOK
+============================================================ -->
 <script>
 const CONFIG = {
   email: "kihokuconnect@gmail.com",
   links: {
-    lemon:   "https://iseji-lemon-farm.github.io/lp/",          // 伊勢路レモン農園
-    hotel:   "https://kihoku-connect.github.io/hotel-support/",  // 宿泊施設サポートLP
-    ai:      "https://kihoku-connect.github.io/ai-support/",    // AI・業務改善支援LP
-    library: "https://machi-library-kihoku.github.io/lp/",      // まちライブラリー@きほく
-    night:   "https://kihokunight-max.github.io/kihoku-night/", // きほくナイト
-    app:     ""                                                 // アプリ（公開後にURLを入れるとボタン表示に切替）
+    hotel:   "https://kihoku-connect.github.io/hotel-support/",    // 宿泊施設サポート
+    ai:      "https://kihoku-connect.github.io/ai-support/",       // AI・業務改善支援
+    hotelAsk:"https://kihoku-connect.github.io/hotel-support/#soudan", // 宿：丸をつけて相談
+    aiAsk:   "https://kihoku-connect.github.io/ai-support/#contact",   // AI：無料相談のフォーム
+    lemon:   "https://iseji-lemon.jp/",                            // 伊勢路レモン農園
+    library: "https://machi-library-kihoku.github.io/lp/",         // まちライブラリー@きほく
+    night:   "https://kihokunight-max.github.io/kihoku-night/",    // きほくナイト
+    ikusei:  "https://apps.apple.com/jp/app/id6789650451",         // アプリ：レモン育成ノート
+    kurashi: "https://apps.apple.com/jp/app/id6803564899",         // アプリ：レモン暮らしノート
+    hassou:  "https://hassou-saitekika.netlify.app/"               // Webツール：発送最適化くん
   },
-  mailSubject: "ポートフォリオサイトからの相談",
-  mailBody: `氏原さんへ
-
-ポートフォリオサイトを見て連絡しました。
-
-お名前：
-事業名・活動名：
-相談したいこと：
-参考URL：
-希望する相談方法：`
+  // メールのひな形（件名と本文）
+  mail: {
+    contact: { subject: "きほくコネクトのページからの相談", body: "氏原さんへ\n\nお名前：\n相談したいこと：" }
+  }
 };
 </script>
 
-<header>
-  <div class="header-in">
-    <a class="brand" href="#top">
-      <img src="logo.png" alt="" onerror="this.parentNode.classList.add('nologo');this.remove()">
-      <span class="brand-fallback">きほくコネクト</span>
-    </a>
-    <div class="header-nav">
-      <a class="ai" href="https://kihoku-connect.github.io/ai-support/">AI・業務改善</a>
-      <a class="btn btn-fill header-cta" href="#contact">相談する</a>
+<style>
+:root{
+  --lemon:#FFD928;--peel:#FFF4BF;--navy:#143654;--orange:#FF9736;--sea:#1D6F9C;--leaf:#2E7D4F;--white:#fff;
+  --head:"M PLUS Rounded 1c","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;
+  --body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  --hand:"Yomogi","Klee","Hiragino Maru Gothic ProN",cursive;
+  --side:max(5vw,20px);
+}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{font:500 16px/1.85 var(--body);color:var(--navy);background:var(--white);overflow-x:clip;word-break:auto-phrase}
+img,svg{max-width:100%;display:block}
+img{height:auto}
+p{text-wrap:pretty}
+a{color:inherit;text-underline-offset:5px}
+button{font:inherit;color:inherit;cursor:pointer}
+ul,ol{list-style:none}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px}
+.stay :focus-visible{outline-color:var(--lemon)}
+.in{max-width:1120px;margin-inline:auto}
+.band{padding:clamp(64px,8vw,112px) var(--side)}
+h1,h2,h3{font-family:var(--head);font-weight:800;text-wrap:balance}
+h1 span,h2 span{display:inline-block}
+h2{font-size:clamp(min(35px,8.6vw),4.4vw,50px);line-height:1.3;letter-spacing:-.015em}
+h3{font-size:22px;line-height:1.45}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:12px 30px;border:0;border-radius:999px;background:var(--navy);color:var(--white);font-weight:700;line-height:1.4;text-decoration:none;text-align:center;transition:transform .15s,background .15s}
+.btn:hover{background:#0B2740}
+.btn:active{transform:translateY(2px)}
+.btn.hot{background:var(--orange);color:var(--navy)}
+.btn.hot:hover{background:#FFAC5E}
+.link{font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px;margin-top:28px}
+
+/* 上の帯 */
+.top{position:sticky;top:0;z-index:20;background:var(--white);padding:8px var(--side)}
+.top .in{display:flex;align-items:center;justify-content:space-between}
+.top img{width:74px}
+.top nav{display:flex;align-items:center;gap:26px}
+.top .link{text-decoration:none;white-space:nowrap;min-width:44px;justify-content:center}.top .link:hover{text-decoration:underline}
+.top .btn{white-space:nowrap;min-height:44px;padding:8px 24px}
+
+/* 最初の画面 */
+.hero{background:var(--lemon);padding:clamp(24px,4vw,56px) var(--side) 0;position:relative;z-index:2}
+.hero .in{display:grid;grid-template:"h s" auto "t s" 1fr/minmax(0,7fr) minmax(0,5fr);column-gap:clamp(28px,5vw,72px)}
+h1{grid-area:h;font-size:clamp(min(39px,10.6vw),5.9vw,76px);line-height:1.2;letter-spacing:-.025em;padding-top:clamp(0px,2vw,28px)}
+.intro{grid-area:t;padding-bottom:clamp(0px,4vw,56px)}
+.lead{margin-top:22px;max-width:32em}
+.lead b{display:block;font:800 clamp(20px,2vw,25px)/1.5 var(--head);margin-bottom:8px;text-wrap:balance}
+.shot{grid-area:s;position:relative;margin-bottom:-40px}
+.shot>img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:24px;transform:rotate(3deg);animation:tilt .4s ease-out}
+@keyframes tilt{from{transform:rotate(-3deg) translateY(16px)}}
+.essay{position:absolute;left:-84px;bottom:26px;width:62%;background:var(--white);padding:9px 9px 6px;transform:rotate(-6deg);box-shadow:0 10px 0 -4px rgba(20,54,84,.25)}
+.essay img{width:100%}
+.essay svg{position:absolute;left:9px;top:9px;width:calc(100% - 18px);overflow:visible}
+.essay path{fill:none;stroke:var(--orange);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:100;animation:maru .9s .7s ease-in-out backwards}
+@keyframes maru{from{stroke-dashoffset:100;opacity:0}5%{opacity:1}}
+.essay figcaption{font:400 15px/1.5 var(--hand);text-align:center;padding-top:4px}
+
+/* レモンの木 */
+.pick{background:var(--peel);padding-top:clamp(92px,9vw,130px)}
+.pick .plain{margin-top:28px;border-top:3px solid var(--navy)}
+.pick .plain li{padding:20px 0;border-bottom:3px solid var(--navy)}
+.pick .plain .btn{margin-top:12px}
+.garden{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:20px}
+.tree{position:relative;aspect-ratio:100/94;width:100%;max-width:620px;margin-inline:auto}
+.tree>svg{position:absolute;inset:0;width:100%;height:100%}
+.tree .guide{position:absolute;left:1%;bottom:1%;width:15%}
+.basket{position:absolute;right:3%;bottom:2%;width:31%;aspect-ratio:1.35}
+.basket img{width:100%;height:100%;object-fit:cover;border-radius:18px 18px 46% 46%/18px 18px 58% 58%;border:5px solid var(--navy)}
+.fruit{position:absolute;width:23%;aspect-ratio:1.18;margin:-9.75% 0 0 -11.5%;padding:0;white-space:nowrap;border:0;background:none;font:800 clamp(13.5px,1.5vw,17px)/1.2 var(--head);z-index:3;transition:transform .35s cubic-bezier(.45,.05,.7,1)}
+.fruit svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fruit span{position:relative}
+.fruit .lf{fill:#5DB36B}
+.fruit.big{width:28%;margin:-11.9% 0 0 -14%;font-size:clamp(17px,2.1vw,24px)}
+.fruit.big .lf{fill:var(--orange)}
+.fruit:hover .skin{fill:#FFE66B}
+.fruit.picked{z-index:4}
+.fruit:focus-visible{outline-offset:0;border-radius:50%}
+.tip{font:400 20px/1.5 var(--hand);margin-top:8px}
+.fruit.shake{animation:shake .5s ease-in-out}
+@keyframes shake{25%{transform:rotate(-11deg)}60%{transform:rotate(9deg)}}
+.fruit.picked{transition:transform .6s cubic-bezier(.5,0,.75,.4)}
+.basket.hit{animation:hit .4s ease-out}
+@keyframes hit{35%{transform:translateY(7px) scale(1.05,.94)}70%{transform:translateY(-3px)}}
+.panel h3{font-size:clamp(25px,3vw,34px);line-height:1.35}
+.panel p{margin-top:10px}
+.panel .btn{margin-top:22px}
+
+/* 宿 */
+.stay{background:var(--navy);color:var(--white)}
+.stay .in{max-width:none;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.scene{--c:#007873;position:relative;overflow:hidden;min-height:640px;padding:clamp(28px,4vw,56px) clamp(20px,5vw,80px);display:flex;flex-direction:column;justify-content:space-between;gap:36px;color:var(--navy)}
+.scene>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.scene>img.on{opacity:1}
+.sign,.pickers{position:relative}
+.sign{transform:rotate(-2deg);transform-origin:0 50%}
+.sign .old{display:inline-block;background:var(--white);padding:4px 14px;font-weight:700}
+.sign .new{font:800 clamp(min(33px,8.2vw),4.3vw,60px)/1.2 var(--head);color:var(--white);letter-spacing:-.02em;margin:8px 0}
+.sign .new span{display:table;background:var(--c);padding:.08em .28em .12em;margin-bottom:.09em;white-space:nowrap;transition:background .4s}
+.sign .tag{display:inline-block;background:var(--navy);color:var(--white);padding:4px 14px;font-weight:700}
+.sign.go2 .new span{animation:pop .4s ease-out backwards}
+.sign.go2 .new span+span{animation-delay:.12s}
+@keyframes pop{from{transform:translateX(-24px);opacity:0}}
+.pickers{background:var(--white);border-radius:18px;padding:14px 18px 16px;align-self:flex-start}
+.pickers div{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.pickers button{border:2px solid var(--navy);background:var(--white);border-radius:999px;min-height:46px;padding:4px 20px;font-weight:700}
+.pickers button[aria-pressed=true]{background:var(--navy);color:var(--white)}
+.scene :focus-visible{outline-color:var(--sea)}
+.stay .t{padding:clamp(40px,5vw,80px) max(5vw,20px) clamp(56px,5vw,80px) clamp(28px,4vw,64px);align-self:center}
+.stay h2{font-size:clamp(min(32px,8vw),2.75vw,38px)}
+.stay p{margin-top:20px}
+.sign p,.pickers p{margin-top:0}
+.stay .first{border-left:6px solid var(--lemon);padding-left:18px}
+.stay .first b{color:var(--lemon);display:block}
+.stay .t .link{color:var(--white)}
+
+/* 注文メモ */
+.memo{background:var(--sea);color:var(--white)}
+.memo .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(28px,5vw,72px);align-items:center}
+.memo p{margin-top:18px}
+.memo .link{color:var(--white)}
+.memo :focus-visible{outline-color:var(--lemon)}
+.desk2{color:var(--navy)}
+.paper{background:var(--white);width:min(100%,340px);padding:16px 24px 26px;font:400 20px/1.75 var(--hand);transform:rotate(-3deg);position:relative}
+.memo .paper{margin:0}
+.sheet{width:calc(100% - 40px);margin:-14px 0 0 40px;background:var(--white);border-collapse:collapse;position:relative;border:4px solid var(--navy)}
+.sheet th,.sheet td{text-align:left;padding:9px 14px;border-bottom:2px solid var(--peel);white-space:nowrap;font-weight:700}
+.sheet th{background:var(--lemon)}
+.sheet.fill tbody tr{animation:rise .45s ease-out backwards}
+.sheet.fill tr:nth-child(1){animation-delay:.3s!important}.sheet.fill tr:nth-child(2){animation-delay:.65s}.sheet.fill tr:nth-child(3){animation-delay:1s}
+@keyframes rise{from{opacity:0;transform:translateY(-26px)}}
+.memo .note{margin:14px 0 0 40px;color:var(--white)}
+.nb{white-space:nowrap}
+
+/* アプリ *//* アプリ */
+.tools{background:var(--peel)}
+.apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px);margin-top:44px}
+.app{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:0 clamp(20px,2.6vw,36px);align-items:end;border-bottom:4px solid var(--navy);overflow:hidden}
+.phone{width:100%;border:6px solid var(--navy);border-bottom:0;border-radius:24px 24px 0 0;height:330px;object-fit:cover;object-position:top}
+.app .d{padding-bottom:28px}
+.ico{width:64px;height:64px;border-radius:18px;margin-bottom:14px}
+.app p{margin:6px 0 18px}
+.app .btn{padding-inline:22px}
+.mine{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.mine b{margin-right:6px}
+.mine ul{display:flex;flex-wrap:wrap;gap:10px 14px}
+.mine li{background:var(--white);padding:0 18px 0 34px;min-height:44px;display:flex;align-items:center;position:relative;font-weight:700;clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%)}
+.mine li::before{content:"";position:absolute;left:16px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--navy)}
+.mine li.use{background:var(--lemon)}
+.mine a{min-height:44px;display:flex;align-items:center}
+
+/* 紀北町に来たら */
+.town{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(28px,5vw,72px);align-items:start}
+.town img{width:100%;object-fit:cover;border-radius:24px;aspect-ratio:3/2}
+.town div+div img{aspect-ratio:16/10}
+.town h2,.town h3{margin-top:24px}
+.town h3{font-size:clamp(25px,3vw,34px);line-height:1.35}
+.town p{margin-top:10px}
+.go{display:flex;flex-wrap:wrap;gap:2px 28px;margin-top:10px}
+.go a{display:inline-flex;align-items:center;gap:12px;font-weight:700;min-height:44px}
+.go svg{width:26px;flex:none;transition:transform .2s}
+.go a:hover svg{transform:translateX(5px)}
+
+/* この人 */
+.life{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:40px clamp(32px,6vw,88px);align-items:center}
+.road{margin-top:36px;position:relative}
+.road li:not(:last-child)::after{content:"";position:absolute;left:17px;top:28px;bottom:-4px;width:6px;background:var(--lemon)}
+.road li{position:relative;padding:0 0 28px 54px}
+.road li:last-child{padding-bottom:0}
+.road li::before{z-index:1;content:"";position:absolute;left:0;top:3px;width:32px;height:26px;border-radius:50%;background:var(--lemon);border:4px solid var(--navy)}
+.road b{display:block;font:800 21px/1.5 var(--head)}
+.faces{position:relative;padding-bottom:78px}
+.faces .big{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:60% 50%;border-radius:24px}
+.faces .sub{position:absolute;left:-26px;bottom:0;width:52%;aspect-ratio:4/3;object-fit:cover;object-position:78% 60%;border-radius:18px;border:8px solid var(--white)}
+.name{margin-top:18px}
+
+/* 相談 */
+.last{background:var(--lemon)}
+.ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,56px);margin-top:36px}
+.ways li{border-top:4px solid var(--navy);padding-top:20px;display:flex;flex-direction:column;align-items:flex-start}
+.ways p{margin:8px 0 20px}
+.ways .btn{margin-top:auto}
+.last .by{margin-top:44px}
+.addr{font-weight:700;user-select:all}
+.copy{border:0;background:none;text-decoration:underline;text-underline-offset:5px;font-weight:700;min-height:44px;padding:0 6px}
+footer{padding:34px var(--side) 42px}
+footer .in{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:center}
+footer p{margin-right:auto}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+
+@media(max-width:820px){
+  .hero .in{grid-template:"h" "s" "t"/minmax(0,1fr)}
+  .garden,.stay .in,.memo .in,.ways,.apps,.life,.town{grid-template-columns:minmax(0,1fr)}
+  .shot{width:min(66%,330px);margin:18px 6px 0 auto}
+  .shot>img{aspect-ratio:1/1.06;object-position:50% 22%}
+  .essay{left:-47%;bottom:-14px;width:74%;padding:6px 6px 3px}
+  .essay svg{left:6px;top:6px;width:calc(100% - 12px)}
+  .essay figcaption{font-size:13px;padding-top:2px}
+  .intro{padding-bottom:44px}.lead{margin-top:30px}
+  .pick{padding-top:56px}
+  .garden{gap:14px;margin-top:10px}
+  .tree{max-width:460px}
+  .fruit{width:27%;margin:-11.4% 0 0 -13.5%}.fruit.big{width:32%;margin:-13.6% 0 0 -16%}
+  .scene{min-height:520px;padding:32px var(--side) 24px}
+  .stay .t{padding:38px var(--side) 60px}
+  .pickers{align-self:stretch}.pickers button{flex:1 0 auto;padding:4px 12px}
+  .sheet{width:100%;margin-left:0}.sheet th,.sheet td{padding:8px 10px}.memo .note{margin-left:0}
+  .apps{gap:36px;margin-top:32px}
+  .app{grid-template-columns:minmax(0,38%) minmax(0,1fr);gap:0 18px}
+  .phone{height:290px;border-width:5px;border-radius:24px 24px 0 0}
+  .ico{width:52px;height:52px;margin-bottom:10px}
+  .app p{margin-bottom:12px}.app .d{padding-bottom:20px}
+  .faces .sub{left:-6px}
+}
+@media(max-width:600px){.top .wide{display:none}.top nav{gap:12px}.top .link{font-size:15px}.top .btn{padding:8px 18px}}
+@media(max-width:480px){.hero .btn,.panel .btn,.stay .btn,.memo .btn,.last .btn{width:100%}.app .btn{padding-inline:12px;width:100%}}
+@media(max-width:350px){.top .link{font-size:14px}.top .btn{padding:8px 14px}.top nav{gap:4px}.top img{width:62px}.sheet th,.sheet td{padding:8px 6px;font-size:15px}.paper{padding-inline:16px;font-size:19px}.app h3{font-size:16px}.fruit{font-size:11.5px;letter-spacing:-.07em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="in">
+  <a href="#top" aria-label="ページの先頭へ"><img src="logo.png" alt="きほくコネクト" width="480" height="409"></a>
+  <nav aria-label="主な行き先"><a class="link" href="#stay">宿の集客</a><a class="link" data-link="ai" href="https://kihoku-connect.github.io/ai-support/" aria-label="AI・業務改善">AI<span class="wide">・業務改善</span></a><a class="btn" href="#contact">相談する</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="in">
+  <h1><span>好きな食べもの、</span><span>1位レモン。</span><span>本当に農家に</span><span>なりました。</span></h1>
+  <div class="shot">
+    <img src="lemon.jpg" alt="レモンの被り物をして、袋入りのレモンを差し出す氏原翔平" width="640" height="800">
+    <figure class="essay">
+      <img src="bunshu.jpg" alt="小学校の文集。好きな食べ物、1位レモン、2位ラーメン、3位チャーハンと手書きで書いてある" width="900" height="769">
+      <svg viewBox="0 0 100 85.4" aria-hidden="true"><path pathLength="100" d="M66 3C54 3 51 18 51 39c0 23 3 38 13 38 11 0 14-17 14-38C78 16 74 1 61 4"/></svg>
+      <figcaption>小学校の文集。本物です。</figcaption>
+    </figure>
+  </div>
+  <div class="intro">
+    <p class="lead"><b>元ホテルマンのレモン農家が、宿の写真とプランを一緒に直します。</b>氏原翔平（しょっぴー）です。ホテル・旅館で約8年働き、三重県紀北町に戻って600本あまりのレモンを育てています。</p>
+    <div class="acts"><a class="btn" href="#stay">宿の方はこちら</a><a class="link" href="#pick">ほかのご用は、木から選ぶ</a></div>
+  </div>
+</div></section>
+
+<section class="band pick" id="pick"><div class="in">
+  <h2><span>ご用のレモンを、</span><span>もいでください。</span></h2>
+  <p class="tip" id="tip" hidden>押すと、もげます。</p>
+  <!-- 行き先の一覧。JavaScriptが動くと、下の木に実としてなります -->
+  <ul class="plain" id="plain">
+    <li data-f="宿の｜集客"><h3>宿のお客さんを増やしたい</h3><p>予約サイトの写真とプランを、一緒に見直します。</p><a class="btn hot" href="#stay">どう直すのか見る</a></li>
+    <li data-f="レモンを｜買う"><h3>レモンを買いたい</h3><p>3種類のレモンを、紀北町の農園から届けます。</p><a class="btn" data-link="lemon" href="https://iseji-lemon.jp/">農園のページへ</a></li>
+    <li data-f="無料の｜アプリ"><h3>レモンを育てたい・使い切りたい</h3><p>農家がつくった、無料のiPhoneアプリがあります。</p><a class="btn" href="#apps">アプリを見る</a></li>
+    <li data-f="町で｜会う"><h3>紀北町で人に会いたい</h3><p>本棚のある部屋と、ゆるい集まりがあります。</p><a class="btn" href="#town">場をのぞく</a></li>
+    <li data-f="事務を｜ラクに"><h3>事務の手間を減らしたい</h3><p>注文メモや在庫表を、1つずつ楽にします。最初の1時間の相談は無料です。</p><a class="btn" href="#memo">どう楽になるのか見る</a></li>
+  </ul>
+  <div class="garden" id="garden" hidden>
+    <div class="tree" id="tree">
+      <svg viewBox="0 0 100 94" aria-hidden="true">
+        <ellipse cx="50" cy="90" rx="47" ry="3.4" fill="#F3DE83"/>
+        <path d="M45 90c2-12 2-20 0-32h10c-2 12-2 20 1 32z" fill="#8A5A36"/>
+        <path d="M47 66L32 52M53 64l15-13" stroke="#8A5A36" stroke-width="3.4" stroke-linecap="round"/>
+        <g fill="#2E7D4F"><circle cx="24" cy="42" r="19"/><circle cx="76" cy="42" r="19"/><circle cx="36" cy="22" r="19"/><circle cx="65" cy="22" r="19"/><circle cx="50" cy="42" r="23"/></g>
+        <g fill="#3C9560"><ellipse cx="21" cy="30" rx="6" ry="2.6" transform="rotate(-35 21 30)"/><ellipse cx="50" cy="9" rx="6" ry="2.6" transform="rotate(12 50 9)"/><ellipse cx="80" cy="30" rx="6" ry="2.6" transform="rotate(38 80 30)"/><ellipse cx="38" cy="56" rx="6" ry="2.6" transform="rotate(18 38 56)"/><ellipse cx="64" cy="58" rx="6" ry="2.6" transform="rotate(-22 64 58)"/><ellipse cx="12" cy="50" rx="5" ry="2.2" transform="rotate(50 12 50)"/></g>
+      </svg>
+      <img class="guide" src="char-point-side.png" alt="" width="305" height="541">
+      <div class="basket" id="basket"><img src="p-crate.jpg" alt="" width="1200" height="800"></div>
+      <div role="tablist" aria-label="ご用を選ぶ" id="fruits"></div>
     </div>
+    <div id="panels" aria-live="polite"></div>
   </div>
-</header>
+</div></section>
 
-<!-- ファーストビュー -->
-<div class="hero" id="top">
-  <div class="hero-in">
-    <div>
-      <p class="hero-lead">KIHOKU CONNECT ｜ 三重県紀北町</p>
-      <h1>地域の<span class="mk">事業</span>と、<span class="mk">場</span>と、<br><span class="mk">仕組み</span>をつくる。</h1>
-      <p class="hero-sub">
-        三重県紀北町でレモン農園を営みながら、<br>
-        地域の事業や活動に必要な<br>
-        Webページ、販売導線、業務の仕組みを整えています。<br>
-        自分でも事業を動かしながら、<br>
-        必要なものをひとつずつ形にしています。
-      </p>
-      <div class="hero-ctas">
-        <a class="btn btn-fill" href="#services">できることを見る</a>
-        <a class="btn btn-ghost" href="#contact">相談してみる</a>
-      </div>
+<section class="stay" id="stay"><div class="in">
+  <div class="scene" id="scene">
+    <img class="on" src="y-umi.jpg" alt="" width="1600" height="616" loading="lazy">
+    <div class="sign" id="sign" aria-live="polite">
+      <p class="old">見本：「スタンダードプラン」を直すと</p>
+      <p class="new" id="s-name"><span>宿に荷物を置いたら、</span><span>海まで競走。</span></p>
+      <p class="tag" id="s-tag">家族の一泊プラン</p>
     </div>
-    <div>
-      <div class="hero-photo">
-        <img src="farm.jpg" alt="紀北町の山の上でPCを開く氏原翔平" onerror="phFallback(this,'KIHOKU')">
-      </div>
-      <p class="hero-photo-caption">拠点は三重県紀北町。海と山のあいだで働いています。</p>
+    <div class="pickers" id="pickers" hidden><p><b>宿の近くにあるものは？</b></p><div></div></div>
+  </div>
+  <div class="t">
+    <h2><span>ホテルと旅館で約8年。</span><span>宿のいいところを、</span><span>予約サイトの</span><span>一行目に。</span></h2>
+    <p>プラン名、写真の順番、口コミの返信、Instagram。フロントにも調理場にも立った元ホテルマンが、宿と一緒に直します。</p>
+    <p class="first"><b>最初の一歩は、90分のページ診断から</b>直すところを3つに絞って、メモでお渡しします。33,000円（税込）から。</p>
+    <div class="acts"><a class="btn hot" data-link="hotel" href="https://kihoku-connect.github.io/hotel-support/">自分の宿の名前で試す</a><a class="link" data-link="hotelAsk" href="https://kihoku-connect.github.io/hotel-support/#soudan">宿のことを相談する</a></div>
+    <p>プラン名の見本は架空、写真はイメージです。</p>
+  </div>
+</div></section>
+
+<section class="band memo" id="memo"><div class="in">
+  <div>
+    <h2><span>その注文メモ、</span><span>表になります。</span></h2>
+    <p>注文、返信、在庫。毎日の面倒な作業を、AIと小さな道具で1つずつ減らします。まず1時間お話を聞いて、減らせそうな作業を3つ書き出します。ここまでは無料です。</p>
+    <div class="acts"><a class="btn hot" data-link="aiAsk" href="https://kihoku-connect.github.io/ai-support/#contact">1時間、無料で相談する</a><a class="link" data-link="ai" href="https://kihoku-connect.github.io/ai-support/">自分のメモで試す</a></div>
+  </div>
+  <div class="desk2">
+    <p class="paper">山田さん みかん2箱 金曜<br>民宿さん 干物5枚 土曜<br>佐藤さん お茶1袋 発送</p>
+    <table class="sheet" id="sheet"><thead><tr><th>お名前</th><th>品</th><th>数</th><th>渡し方</th></tr></thead><tbody><tr><td>山田さん</td><td>みかん</td><td>2箱</td><td>金曜</td></tr><tr><td>民宿さん</td><td>干物</td><td>5枚</td><td>土曜</td></tr><tr><td>佐藤さん</td><td>お茶</td><td>1袋</td><td>発送</td></tr></tbody></table>
+    <p class="note">名前も中身も架空の見本です。</p>
+  </div>
+</div></section>
+
+<section class="band" id="me"><div class="in life">
+  <div>
+    <h2><span>文集に書いたことが、</span><span>仕事になりました。</span></h2>
+    <ol class="road">
+      <li><b>小学生のころ</b>文集の「好きな食べ物」に、1位レモン。ちなみに2位はラーメン、3位はチャーハン。</li>
+      <li><b>ホテル・旅館で約8年</b>フロント、レストラン、調理補助、予約、営業。台湾へも3度、現地まで営業に行きました。</li>
+      <li><b>紀北町に戻る</b>熊野古道伊勢路のふもとで、レモン農家に。いまは600本あまり。</li>
+      <li><b>きほくコネクト</b>宿の現場で覚えたことを、三重の宿の手伝いに使っています。</li>
+    </ol>
+  </div>
+  <div>
+    <div class="faces">
+      <img class="big" src="field.jpg" alt="畑で、もいだばかりのレモンを見つめる氏原翔平" width="720" height="480" loading="lazy">
+      <img class="sub" src="farm.jpg" alt="紀北町の海と町を見下ろす山の上で、パソコンを開く氏原翔平" width="1024" height="576" loading="lazy">
     </div>
+    <p class="name"><b>氏原翔平（うじはら しょうへい）</b><br>きほくコネクト代表／伊勢路レモン農園 園主</p>
   </div>
-</div>
+</div></section>
 
-<!-- プロフィール -->
-<section id="profile">
-  <div class="wrap">
-    <p class="eyebrow">PROFILE</p>
-    <h2>プロフィール</h2>
-    <p class="sub">&nbsp;</p>
-    <div class="profile-grid">
-      <div class="profile-photo">
-        <img src="profile2.jpg" alt="デスクで作業する氏原翔平" onerror="phFallback(this,'PROFILE')">
-      </div>
-      <div class="profile-body">
-        <p class="profile-name">氏原翔平（うじはら しょうへい）</p>
-        <p>三重県紀北町在住。伊勢路レモン農園を運営しています。</p>
-        <p>あわせて「きほくコネクト」として、地域の事業者支援、AI・業務改善支援、宿泊施設の販売促進支援、地域イベントの企画・運営、Webページ制作、アプリ・ツール開発を行っています。</p>
-        <p>自分自身が農園を運営しているので、販売ページづくり、注文管理、発送、SNS発信、問い合わせ対応の「地味に面倒なところ」を、現場感を持って理解しています。</p>
-        <p>大切にしているのは、地域で事業を続ける人が、少し動きやすくなる仕組みや導線をつくること。大きな変革ではなく、今ある業務やページから、小さく整えていきます。</p>
-      </div>
-    </div>
+<section class="band tools" id="apps"><div class="in">
+  <h2><span>レモン農家がつくった、</span><span>無料のアプリです。</span></h2>
+  <div class="apps">
+    <article class="app">
+      <img class="phone" src="app-ikusei.jpg" alt="レモン育成ノートの画面。今日のチェックが並んでいる" width="560" height="1212" loading="lazy">
+      <div class="d"><img class="ico" src="icon-ikusei.png" alt="" width="256" height="256" loading="lazy">
+      <h3>レモン育成ノート</h3><p>鉢植えのレモンを、収穫まで。毎日のチェックと、月ごとのやること。</p>
+      <a class="btn" data-link="ikusei" href="https://apps.apple.com/jp/app/id6789650451" target="_blank" rel="noopener" aria-label="レモン育成ノートをApp Storeで見る">App Storeで見る</a></div>
+    </article>
+    <article class="app">
+      <img class="phone" src="app-kurashi.jpg" alt="レモン暮らしノートの画面。今日のおすすめの使い方が出ている" width="560" height="1217" loading="lazy">
+      <div class="d"><img class="ico" src="icon-kurashi.jpg" alt="" width="256" height="256" loading="lazy">
+      <h3>レモン暮らしノート</h3><p>買ったレモンを、最後の1個まで。使い方のアイデア500件。</p>
+      <a class="btn" data-link="kurashi" href="https://apps.apple.com/jp/app/id6803564899" target="_blank" rel="noopener" aria-label="レモン暮らしノートをApp Storeで見る">App Storeで見る</a></div>
+    </article>
   </div>
-</section>
+  <div class="mine"><b>農園の仕事用にも</b><ul><li class="use"><a data-link="hassou" href="https://hassou-saitekika.netlify.app/" target="_blank" rel="noopener">発送最適化くんを使ってみる</a></li></ul><p>レモンのレジ、農作業日誌、経費帳は、自分用につくって使っています。</p></div>
+</div></section>
 
-<!-- レモンのこと -->
-<section class="lemon" id="lemon">
-  <div class="wrap">
-    <p class="eyebrow">LEMON</p>
-    <h2>そもそも、レモンをつくって売っています</h2>
-    <p class="sub">支援の土台には、自分の農園があります。</p>
-    <div class="lemon-grid">
-      <div class="lemon-body">
-        <p>伊勢路レモン農園として、三重県紀北町でレモンを栽培しています。テーマは「レモンのある暮らしを届ける」こと。品種ごとの味わいの違いも、農園の楽しみのひとつです。</p>
-        <div class="chips">
-          <span class="chip">マイヤーレモン</span>
-          <span class="chip">姫レモン</span>
-          <span class="chip">ピンクレモネード</span>
-        </div>
-        <p>栽培から収穫、選果、梱包、発送、そしてLINEやLPでの販売案内まで、自分たちの手でやっています。</p>
-        <p>だからこそ、販売ページや注文管理、SNS発信の「つまずきやすいところ」が実感としてわかります。このサイトで紹介している支援は、すべてこの現場から生まれたものです。</p>
-        <a class="btn btn-fill" data-link="lemon" href="#" target="_blank" rel="noopener">農園のページを見る</a>
-      </div>
-      <div>
-        <div class="lemon-photo">
-          <img src="lemon.jpg" alt="レモンの被り物でレモンを届ける氏原翔平" onerror="phFallback(this,'LEMON')">
-        </div>
-        <p class="lemon-caption">レモン、こういうテンションで届けています</p>
-      </div>
-    </div>
+<section class="band"><div class="in town">
+  <div>
+    <img src="three-cut.jpg" alt="手袋の上の、半分に切った3種類のレモン。桃色、だいだい色、はちみつ色" width="720" height="480" loading="lazy">
+    <h2><span>切ると、</span><span>3つとも色が違います。</span></h2>
+    <p>ピンクレモネード、姫レモン、マイヤーレモン。10月から1月ごろまで、伊勢路レモン農園から届けています。</p>
+    <div class="go"><a data-link="lemon" href="https://iseji-lemon.jp/" target="_blank" rel="noopener">農園のページへ<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18h26M20 7l11 11-11 11"/></svg></a></div>
   </div>
-</section>
-
-<!-- できること -->
-<section class="services" id="services">
-  <div class="wrap">
-    <p class="eyebrow">SERVICES</p>
-    <h2>ページと導線と仕組みで、できること</h2>
-    <p class="sub">ページをつくる。作業をラクにする。お客さんに届くようにする。<br>この3つの面からお手伝いします。</p>
-    <div class="svc-list">
-      <div class="svc">
-        <h3>Webページ・LP制作</h3>
-        <p>農園、地域活動、宿泊施設、イベント、サービス紹介など。伝えたい相手に届く、シンプルなページをつくります。</p>
-      </div>
-      <div class="svc">
-        <h3>AI・業務改善支援</h3>
-        <p>注文メモ、在庫表、返信文、Googleフォーム、スプレッドシート、発送リストなど。今ある業務から「面倒な作業を1つ減らす」ところから始めます。</p>
-        <a class="more" href="https://kihoku-connect.github.io/ai-support/">AI支援のページを見る</a>
-      </div>
-      <div class="svc">
-        <h3>宿泊施設の販促支援</h3>
-        <p>OTA改善、宿泊プラン作成、口コミ返信、予約導線、Instagram連携など。いまある写真とプランから、予約につながる導線を整えます。</p>
-      </div>
-      <div class="svc">
-        <h3>地域イベント・場づくり</h3>
-        <p>まちライブラリー、きほくナイトなど、人がゆるく集まる場の企画・運営。告知から申込までの流れも一緒につくります。</p>
-      </div>
-      <div class="svc">
-        <h3>小さなアプリ・ツール開発</h3>
-        <p>農園運営や地域事業の中で「あったら助かる」道具を、小さく形にします。</p>
-      </div>
-    </div>
+  <div id="town">
+    <img src="books.jpg" alt="まちライブラリー@きほくの本棚" width="552" height="415" loading="lazy">
+    <h3>紀北町に来たら、本棚の前で会いましょう。</h3>
+    <p>紀伊長島駅から歩いて5分の私設図書室「<span class="nb">まちライブラリー@きほく</span>」と、ゆるい集まり「きほくナイト」を開いています。</p>
+    <div class="go"><a data-link="library" href="https://machi-library-kihoku.github.io/lp/" target="_blank" rel="noopener">図書室を見る<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18h26M20 7l11 11-11 11"/></svg></a><a data-link="night" href="https://kihokunight-max.github.io/kihoku-night/" target="_blank" rel="noopener">きほくナイトとは<svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18h26M20 7l11 11-11 11"/></svg></a></div>
   </div>
-</section>
+</div></section>
 
-<!-- プロジェクト -->
-<section id="projects">
-  <div class="wrap">
-    <p class="eyebrow">PROJECTS</p>
-    <h2>プロジェクト</h2>
-    <p class="sub">実際に運営・制作しているものです。</p>
-    <div class="cards">
+<section class="band last" id="contact"><div class="in">
+  <h2><span>ひとことで、</span><span>大丈夫です。</span></h2>
+  <ul class="ways">
+    <li><h3>宿のこと</h3><p>当てはまる項目に丸をつけると、相談メールの下書きができます。</p><a class="btn" data-link="hotelAsk" href="https://kihoku-connect.github.io/hotel-support/#soudan">丸をつけて相談する</a></li>
+    <li><h3>事務の手間のこと</h3><p>短いフォームで送れます。最初の1時間は無料です。</p><a class="btn" data-link="aiAsk" href="https://kihoku-connect.github.io/ai-support/#contact">無料で相談する</a></li>
+    <li><h3>そのほかのこと</h3><p>お名前と、気になっていることを1行。それだけで大丈夫です。</p><a class="btn" id="mail" data-mail="contact" href="mailto:kihokuconnect@gmail.com">メールを書く</a></li>
+  </ul>
+  <p class="by">メールの画面が開かないときは、こちらへ。<br><span class="addr" id="addr">kihokuconnect@gmail.com</span> <button type="button" class="copy" id="copy" hidden>コピー</button> <a class="link" id="gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=kihokuconnect@gmail.com" target="_blank" rel="noopener">Gmailで書く</a></p>
+</div></section>
+</main>
 
-      <div class="card">
-        <div class="card-img"><img src="work1.jpg" alt="伊勢路レモン農園" onerror="phFallback(this,'伊勢路レモン農園')"></div>
-        <div class="card-body">
-          <p class="card-cat">農園運営／販売ページ／SNS・LINE導線</p>
-          <h3>伊勢路レモン農園</h3>
-          <p>三重県紀北町で運営するレモン農園。栽培、販売、発送から、LP制作、LINEでの販売案内まで、自分たちで実践しています。この農園運営が、いまの支援活動の土台になっています。</p>
-          <a class="btn btn-fill" data-link="lemon" href="#" target="_blank" rel="noopener">農園のページを見る</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img"><img src="hotel.jpg" alt="宿泊施設サポート" onerror="phFallback(this,'宿泊施設サポート')"></div>
-        <div class="card-body">
-          <p class="card-cat">宿泊施設支援／OTA改善／予約導線</p>
-          <h3>宿泊施設サポート</h3>
-          <p>宿泊施設向けに、OTA、写真、プラン、口コミ、Instagramなどを見直し、予約前の不安を減らす販売導線を整えます。</p>
-          <a class="btn btn-fill" data-link="hotel" href="#" target="_blank" rel="noopener">サポート内容を見る</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img"><img src="ai.jpg" alt="AI・業務改善支援" onerror="phFallback(this,'AI・業務改善支援')"></div>
-        <div class="card-body">
-          <p class="card-cat">AI支援／業務改善／相談窓口</p>
-          <h3>AI・業務改善支援</h3>
-          <p>地域の小さな事業者向けに、注文メモ、在庫表、返信文などの日々の面倒な作業を「1つ減らす」支援をしています。手書きメモが表になる見本と、30秒の診断を試せます。初回1時間の相談は無料です。</p>
-          <a class="btn btn-fill" data-link="ai" href="#" target="_blank" rel="noopener">AI支援のページを見る</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img"><img src="work2.jpg" alt="まちライブラリー@きほく" onerror="phFallback(this,'まちライブラリー@きほく')"></div>
-        <div class="card-body">
-          <p class="card-cat">地域の場づくり／Webページ制作</p>
-          <h3>まちライブラリー@きほく</h3>
-          <p>本を通じて、人と人がゆるくつながる小さな私設図書室。紹介ページと、スプレッドシートから蔵書を自動表示する仕組みを整えています。</p>
-          <a class="btn btn-fill" data-link="library" href="#" target="_blank" rel="noopener">図書室のページを見る</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img"><img src="work3.jpg" alt="きほくナイト" onerror="phFallback(this,'きほくナイト')"></div>
-        <div class="card-body">
-          <p class="card-cat">地域イベント／告知ページ制作</p>
-          <h3>きほくナイト</h3>
-          <p>みんなのリアルな話を持ち寄る、ゆるい地域イベント。告知ページからGoogleフォーム申込までの導線を整えています。</p>
-          <a class="btn btn-fill" data-link="night" href="#" target="_blank" rel="noopener">イベントページを見る</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="card-img"><img src="work4.jpg" alt="アプリ・ツール開発" onerror="phFallback(this,'アプリ・ツール開発')"></div>
-        <div class="card-body">
-          <p class="card-cat">アプリ開発／業務支援ツール</p>
-          <h3>アプリ・ツール開発</h3>
-          <p>地域事業や農園運営の中から生まれた、小さなアプリや業務支援ツールを開発しています。現在、アプリは申請中です。公開でき次第、こちらでご案内します。</p>
-          <span class="badge" id="app-slot">近日公開</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- 相談できること -->
-<section class="consult" id="consult">
-  <div class="wrap">
-    <p class="eyebrow">CONSULT</p>
-    <h2>こんなときに、声をかけてください</h2>
-    <p class="sub">&nbsp;</p>
-    <ul>
-      <li>農園や地域商品の販売ページを作りたい</li>
-      <li>イベントや地域活動の告知ページを作りたい</li>
-      <li>宿泊施設のOTAや予約導線を見直したい</li>
-      <li>注文、在庫、発送、問い合わせ対応を少し楽にしたい</li>
-      <li>SNSやLINE、ニュースレターの導線を整えたい</li>
-      <li>小さなアプリやツールを作りたい</li>
-      <li>何から整えるとよいか、まず相談したい</li>
-    </ul>
-    <p class="axis">
-      なんでもできます、とは言いません。<br>
-      やっているのは、地域の小さな事業や活動を「ページ・導線・仕組み」で整えること。<br>
-      大きな仕組みより、明日から使えるものを一緒につくります。
-    </p>
-    <p class="consult-after">
-      きれいな資料を作る前に、いま動いているページ、注文メモ、SNS、予約導線を一緒に見ます。<br>
-      どこから整えると楽になるか。どこを直すと伝わりやすくなるか。<br>
-      そこから一緒に考えます。
-    </p>
-    <a class="btn btn-fill" href="#contact">まずは相談してみる</a>
-  </div>
-</section>
-
-<!-- お問い合わせ -->
-<section class="contact" id="contact">
-  <div class="wrap">
-    <p class="eyebrow">CONTACT</p>
-    <h2>お問い合わせ</h2>
-    <p class="sub">&nbsp;</p>
-    <p class="lead">
-      相談は、メールで受け付けています。<br>
-      うまく書けなくても大丈夫です。<br>
-      ひとことだけでも構いません。
-    </p>
-    <a class="btn btn-fill" id="mail-btn" href="#">メールで相談する</a>
-    <p class="mailnote">※ メールソフトが開きます</p>
-    <p class="formnote">注文や返信など、日々の作業を減らす相談は<br><a href="https://kihoku-connect.github.io/ai-support/#contact">無料相談のフォームからも送れます</a></p>
-  </div>
-</section>
-
-<footer>
-  <img src="logo.png" alt="きほくコネクト" onerror="this.remove()">
-  <p>きほくコネクト｜氏原翔平（三重県紀北町）</p>
-  <p>© 2026 Kihoku Connect</p>
-  <a class="totop" href="#top">ページ上部へ戻る</a>
-</footer>
+<footer><div class="in">
+  <p>きほくコネクト｜氏原翔平｜三重県紀北町</p>
+  <a data-link="hotel" href="https://kihoku-connect.github.io/hotel-support/">宿のサポート</a>
+  <a data-link="ai" href="https://kihoku-connect.github.io/ai-support/">AI支援</a>
+  <a data-link="lemon" href="https://iseji-lemon.jp/">伊勢路レモン農園</a>
+</div></footer>
 
 <script>
-// 画像が無いときのプレースホルダー
-function phFallback(img, label){
-  const ph = document.createElement("div");
-  ph.className = "ph";
-  ph.textContent = label;
-  img.parentNode.appendChild(ph);
-  img.remove();
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+
+/* リンクとメール */
+$$("[data-link]").forEach(a => { const u = CONFIG.links[a.dataset.link]; if (u) a.href = u; });
+const enc = m => [CONFIG.mail[m].subject, CONFIG.mail[m].body].map(encodeURIComponent);
+$$("[data-mail]").forEach(a => { const [s, b] = enc(a.dataset.mail); a.href = `mailto:${CONFIG.email}?subject=${s}&body=${b}`; });
+{ const [s, b] = enc("contact"); $("#gmail").href = `https://mail.google.com/mail/?view=cm&fs=1&to=${CONFIG.email}&su=${s}&body=${b}`; }
+$("#addr").textContent = CONFIG.email;
+if (navigator.clipboard) {
+  $("#copy").hidden = false;
+  $("#copy").onclick = async e => {
+    try { await navigator.clipboard.writeText(CONFIG.email); e.target.textContent = "コピーしました"; }
+    catch { e.target.textContent = "長押しでコピーしてください"; }
+  };
 }
 
-// CONFIG の反映
-document.addEventListener("DOMContentLoaded", () => {
-  // プロジェクトリンク
-  document.querySelectorAll("[data-link]").forEach(a => {
-    const url = CONFIG.links[a.dataset.link];
-    if (url) { a.href = url; } else { a.removeAttribute("target"); a.href = "#"; }
-  });
-
-  // アプリ：URLが入ったら「近日公開」→ボタンに切替
-  if (CONFIG.links.app) {
-    const slot = document.getElementById("app-slot");
-    const btn = document.createElement("a");
-    btn.className = "btn btn-fill";
-    btn.href = CONFIG.links.app;
-    btn.target = "_blank";
-    btn.rel = "noopener";
-    btn.textContent = "アプリを見る";
-    slot.replaceWith(btn);
-  }
-
-  // メールCTA
-  const mail = document.getElementById("mail-btn");
-  mail.href = "mailto:" + CONFIG.email
-    + "?subject=" + encodeURIComponent(CONFIG.mailSubject)
-    + "&body=" + encodeURIComponent(CONFIG.mailBody);
+/* 宿の見本：景色を選ぶとプラン名が変わる（文は宿のページと同じ） */
+const PLANS = [
+  ["海",   "umi",    "#007873", "宿に荷物を置いたら、", "海まで競走。",   "家族の一泊プラン"],
+  ["夕日", "sunset", "#C2410C", "夕日と、",             "くだらない話と。", "友だち旅プラン"],
+  ["山",   "mori",   "#1F7A3A", "スマホをしまって、",   "山の一日。",     "ひとり旅プラン"],
+  ["港町", "minato", "#1B5FC0", "港の町を、",           "あてもなく。",   "ふたり旅プラン"]
+];
+const scene = $("#scene"), shots = [scene.querySelector("img")], chips = $("#pickers div");
+PLANS.forEach(([name, , color, a, z, tag], i) => {
+  const c = document.createElement("button");
+  c.type = "button"; c.textContent = name; c.setAttribute("aria-pressed", !i);
+  c.onclick = () => {
+    if (!shots[i]) { shots[i] = new Image(); shots[i].alt = ""; shots[i].src = `y-${PLANS[i][1]}.jpg`; scene.prepend(shots[i]); void shots[i].offsetWidth; }
+    shots.forEach((s, k) => s.classList.toggle("on", k === i));
+    [...chips.children].forEach((x, k) => x.setAttribute("aria-pressed", k === i));
+    scene.style.setProperty("--c", color);
+    const [p, q] = $("#s-name").children; p.textContent = a; q.textContent = z; $("#s-tag").textContent = tag;
+    const g = $("#sign"); g.classList.remove("go2"); void g.offsetWidth; g.classList.add("go2");
+  };
+  chips.append(c);
 });
+$("#pickers").hidden = false;
+/* 注文メモ：見えたら、表に1行ずつ入る */
+if (window.IntersectionObserver) new IntersectionObserver((es, ob) => {
+  if (es.some(e => e.isIntersecting)) { ob.disconnect(); $("#sheet").classList.add("fill"); }
+}, { threshold: .5 }).observe($("#sheet"));
+
+/* レモンの木：一覧の項目を、木になる実に変える */
+const at = [[50,37],[29,18],[71,18],[18,46],[82,46]];   // 実の中心（左から%, 上から%）
+const tree = $("#tree"), basket = $("#basket"), bar = $("#fruits"), panels = $("#panels");
+const items = $$("#plain li").map((li, i) => {
+  const f = document.createElement("button");
+  f.type = "button"; f.id = "f" + i; f.className = "fruit" + (i ? "" : " big");
+  f.setAttribute("role", "tab"); f.setAttribute("aria-controls", "p" + i);
+  f.setAttribute("aria-label", li.querySelector("h3").textContent);
+  f.style.left = at[i][0] + "%"; f.style.top = at[i][1] / .94 + "%";
+  f.innerHTML = `<svg viewBox="0 0 118 100" aria-hidden="true"><path class="lf" d="M60 12C70-8 92-10 102-2 94 12 78 18 60 12z"/><path class="skin" d="M6 52C14 46 16 40 24 30 40 8 78 8 94 30c8 10 10 16 18 22-8 6-10 12-18 22C78 96 40 96 24 74 16 64 14 58 6 52z" fill="#FFD928" stroke="#143654" stroke-width="4" stroke-linejoin="round"/></svg><span>${li.dataset.f.replace("｜","<br>")}</span>`;
+  const p = document.createElement("div");
+  p.className = "panel"; p.id = "p" + i; p.setAttribute("role", "tabpanel"); p.setAttribute("aria-labelledby", f.id);
+  p.append(...li.childNodes);
+  bar.append(f); panels.append(p);
+  return { f, p };
+});
+let now = -1;   // まだ何ももいでいない
+const place = () => items.forEach(({ f }, i) => {
+  if (i !== now) { f.style.transform = ""; return; }
+  const x = basket.offsetLeft + basket.offsetWidth / 2 - (f.offsetLeft + f.offsetWidth / 2);
+  const y = basket.offsetTop + basket.offsetHeight * .3 - (f.offsetTop + f.offsetHeight / 2);
+  f.style.transform = `translate(${x}px,${y}px) rotate(12deg)`;
+});
+const show = n => items.forEach(({ f, p }, i) => {
+    f.setAttribute("aria-selected", i === n); f.tabIndex = i === n ? 0 : -1; p.hidden = i !== n;
+  });
+const again = (el, c) => { el.classList.remove(c); void el.offsetWidth; el.classList.add(c); };
+const pick = n => {
+  if (n === now) return;
+  now = n; show(n);
+  items.forEach(({ f }, i) => { f.classList.remove("shake"); f.classList.toggle("picked", i === n); });
+  place(); setTimeout(() => again(basket, "hit"), 560);
+};
+items.forEach(({ f }, i) => {
+  f.onclick = () => pick(i);
+  f.onkeydown = e => {
+    const d = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+    if (!d) return;
+    e.preventDefault(); const n = (i + d + items.length) % items.length; pick(n); items[n].f.focus();
+  };
+});
+$("#plain").hidden = true; $("#garden").hidden = $("#tip").hidden = false;
+show(0);   // 宿の案内は最初から見せておく
+/* 木が見えたら、宿の実がゆれて落ちる。先に押されたら何もしない */
+if (matchMedia("(prefers-reduced-motion:reduce)").matches || !window.IntersectionObserver) pick(0);
+else new IntersectionObserver((es, ob) => {
+  if (!es.some(e => e.isIntersecting)) return;
+  ob.disconnect();
+  setTimeout(() => {
+    if (now >= 0) return;
+    again(items[0].f, "shake");
+    setTimeout(() => {
+      if (now >= 0) return;
+      pick(0);
+      items.slice(1).forEach(({ f }, k) => setTimeout(() => { if (now === 0) again(f, "shake"); }, 1000 + k * 180));
+    }, 550);
+  }, 500);
+}, { threshold: .6 }).observe(tree);
+new ResizeObserver(place).observe(tree);
+}
 </script>
-
-<!-- ============================================================
-  必要画像（index.html と同じ階層に置いてください）
-
-  logo.png      … きほくコネクトのロゴ（ヘッダー・フッター）
-  farm.jpg      … ファーストビュー右の写真
-  profile2.jpg  … プロフィール写真（デスクで作業する写真）
-  lemon.jpg     … レモンセクションの写真（レモン被り）
-  work1.jpg     … 伊勢路レモン農園カード
-  work2.jpg     … まちライブラリー@きほくカード
-  work3.jpg     … きほくナイトカード
-  work4.jpg     … アプリ・ツール開発カード
-  ai.jpg        … AI・業務改善支援カード（LPのスクリーンショットでOK）
-  hotel.jpg     … 宿泊施設サポートカード（LPのスクリーンショットでOK）
-
-  ※ 画像が無い場合は自動でプレースホルダー表示になります
-============================================================= -->
 </body>
 </html>
