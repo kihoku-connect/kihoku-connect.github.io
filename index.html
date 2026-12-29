@@ -14,7 +14,8 @@
 <meta property="og:image" content="https://kihoku-connect.github.io/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFD928">
-<link rel="icon" href="icon-kurashi.jpg">
+<link rel="icon" type="image/png" sizes="96x96" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@800&family=Yomogi&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
@@ -180,7 +181,7 @@ h1{grid-area:h;font-size:clamp(min(39px,10.6vw),5.9vw,76px);line-height:1.2;lett
 .memo .note{margin:14px 0 0 40px;color:var(--white)}
 .nb{white-space:nowrap}
 
-/* アプリ *//* アプリ */
+/* アプリ */
 .tools{background:var(--peel)}
 .apps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px);margin-top:44px}
 .app{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:0 clamp(20px,2.6vw,36px);align-items:end;border-bottom:4px solid var(--navy);overflow:hidden}
@@ -222,6 +223,13 @@ h1{grid-area:h;font-size:clamp(min(39px,10.6vw),5.9vw,76px);line-height:1.2;lett
 .faces .sub{position:absolute;left:-26px;bottom:0;width:52%;aspect-ratio:4/3;object-fit:cover;object-position:78% 60%;border-radius:18px;border:8px solid var(--white)}
 .name{margin-top:18px}
 
+/* プロフィール */
+.prof{margin-top:clamp(64px,8vw,104px)}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,88px);margin-top:36px}
+.jobs>div{border-top:4px solid var(--navy);padding-top:18px}
+.jobs li{position:relative;padding-left:24px;margin-top:12px}
+.jobs li::before{content:"";position:absolute;left:0;top:.6em;width:13px;height:10px;border-radius:50%;background:var(--lemon);border:2px solid var(--navy)}
+
 /* 相談 */
 .last{background:var(--lemon)}
 .ways{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px clamp(24px,4vw,56px);margin-top:36px}
@@ -237,8 +245,9 @@ footer p{margin-right:auto}
 footer a{min-height:44px;display:inline-flex;align-items:center}
 
 @media(max-width:820px){
+  .top .link.wide{display:none}
   .hero .in{grid-template:"h" "s" "t"/minmax(0,1fr)}
-  .garden,.stay .in,.memo .in,.ways,.apps,.life,.town{grid-template-columns:minmax(0,1fr)}
+  .garden,.stay .in,.memo .in,.ways,.apps,.life,.town,.jobs{grid-template-columns:minmax(0,1fr)}
   .shot{width:min(66%,330px);margin:18px 6px 0 auto}
   .shot>img{aspect-ratio:1/1.06;object-position:50% 22%}
   .essay{left:-47%;bottom:-14px;width:74%;padding:6px 6px 3px}
@@ -270,7 +279,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
 
 <header class="top"><div class="in">
   <a href="#top" aria-label="ページの先頭へ"><img src="logo.png" alt="きほくコネクト" width="480" height="409"></a>
-  <nav aria-label="主な行き先"><a class="link" href="#stay">宿の集客</a><a class="link" data-link="ai" href="https://kihoku-connect.github.io/ai-support/" aria-label="AI・業務改善">AI<span class="wide">・業務改善</span></a><a class="btn" href="#contact">相談する</a></nav>
+  <nav aria-label="主な行き先"><a class="link wide" href="#profile">プロフィール</a><a class="link" href="#stay">宿の集客</a><a class="link" data-link="ai" href="https://kihoku-connect.github.io/ai-support/" aria-label="AI・業務改善">AI<span class="wide">・業務改善</span></a><a class="btn" href="#contact">相談する</a></nav>
 </div></header>
 
 <main id="top">
@@ -285,7 +294,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
     </figure>
   </div>
   <div class="intro">
-    <p class="lead"><b>元ホテルマンのレモン農家が、宿の写真とプランを一緒に直します。</b>氏原翔平（しょっぴー）です。ホテル・旅館で約8年働き、三重県紀北町に戻って600本あまりのレモンを育てています。</p>
+    <p class="lead"><b>元ホテルマンのレモン農家が、宿の写真とプランを一緒に直します。</b><a href="#profile">氏原翔平</a>です。三重県紀北町に戻ってホテル・旅館で約8年働き、いまは600本あまりのレモンを育てています。</p>
     <div class="acts"><a class="btn" href="#stay">宿の方はこちら</a><a class="link" href="#pick">ほかのご用は、木から選ぶ</a></div>
   </div>
 </div></section>
@@ -355,9 +364,9 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
     <h2><span>文集に書いたことが、</span><span>仕事になりました。</span></h2>
     <ol class="road">
       <li><b>小学生のころ</b>文集の「好きな食べ物」に、1位レモン。ちなみに2位はラーメン、3位はチャーハン。</li>
-      <li><b>ホテル・旅館で約8年</b>フロント、レストラン、調理補助、予約、営業。台湾へも3度、現地まで営業に行きました。</li>
-      <li><b>紀北町に戻る</b>熊野古道伊勢路のふもとで、レモン農家に。いまは600本あまり。</li>
-      <li><b>きほくコネクト</b>宿の現場で覚えたことを、三重の宿の手伝いに使っています。</li>
+      <li><b>紀北町に戻り、ホテルに就職</b>ホテル・旅館で約8年。フロントにも調理場にも立ちました。</li>
+      <li><b>レモン農家になる</b>ホテルを辞めて、熊野古道伊勢路のふもとで農園を。いまは600本あまり。</li>
+      <li><b>いま</b>レモンを育てながら、宿の現場で覚えたことを、きほくコネクトとして三重の宿の手伝いに使っています。</li>
     </ol>
   </div>
   <div>
@@ -365,7 +374,34 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
       <img class="big" src="field.jpg" alt="畑で、もいだばかりのレモンを見つめる氏原翔平" width="720" height="480" loading="lazy">
       <img class="sub" src="farm.jpg" alt="紀北町の海と町を見下ろす山の上で、パソコンを開く氏原翔平" width="1024" height="576" loading="lazy">
     </div>
-    <p class="name"><b>氏原翔平（うじはら しょうへい）</b><br>きほくコネクト代表／伊勢路レモン農園 園主</p>
+    <p class="name"><b>氏原翔平（うじはら しょうへい）</b><br>きほくコネクト代表／伊勢路レモン農園 園主<br>名城大学出身</p>
+  </div>
+</div>
+<div class="in prof" id="profile">
+  <h2>プロフィール</h2>
+  <div class="jobs">
+    <div><h3>宿の仕事</h3><ul>
+      <li>ホテル・旅館に約8年勤務。フロント、レストラン、調理補助、予約、営業を経験</li>
+      <li>台湾で3度の現地営業</li>
+      <li>一棟貸しの立ち上げと、運営のサポート</li>
+      <li>キャンプ場の立ち上げの手伝い（システムの設定、最初の販促、現場スタッフ）</li>
+      <li>三重県内の宿の販促（予約サイトの登録、プラン作成、SNS運用）</li>
+    </ul></div>
+    <div><h3>教える・話す仕事</h3><ul>
+      <li>宿泊施設向けに、予約サイトとSNSの勉強会を2回開催。2027年1月に3回目を予定</li>
+      <li>AI実践講座の講師</li>
+      <li>イベントで、AIについて3回登壇</li>
+    </ul></div>
+    <div><h3>農業と、道具づくり</h3><ul>
+      <li>伊勢路レモン農園の園主。3種類、600本あまりのレモンを栽培</li>
+      <li>無料のiPhoneアプリを2本公開</li>
+      <li>レジや農作業日誌など、農園で使う道具を自作</li>
+      <li>食品をつくる会社のAI活用を支援</li>
+    </ul></div>
+    <div><h3>地域のこと</h3><ul>
+      <li>私設図書室「<span class="nb">まちライブラリー@きほく</span>」を運営</li>
+      <li>若者の集まり「きほくナイト」を、2026年に5回開催</li>
+    </ul></div>
   </div>
 </div></section>
 
@@ -416,6 +452,7 @@ footer a{min-height:44px;display:inline-flex;align-items:center}
 
 <footer><div class="in">
   <p>きほくコネクト｜氏原翔平｜三重県紀北町</p>
+  <a href="#profile">プロフィール</a>
   <a data-link="hotel" href="https://kihoku-connect.github.io/hotel-support/">宿のサポート</a>
   <a data-link="ai" href="https://kihoku-connect.github.io/ai-support/">AI支援</a>
   <a data-link="lemon" href="https://iseji-lemon.jp/">伊勢路レモン農園</a>
